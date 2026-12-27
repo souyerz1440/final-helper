@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Final Helper · 期末复习习题集导航</title>
+  <meta name="description" content="整合实用多元统计分析、数据库系统概念与计算机网络三门核心课程的 MyST Book 习题与解析导航站">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --bg-accent: radial-gradient(circle at 12% 10%, rgba(56, 189, 248, 0.14), transparent 36%),
+                   radial-gradient(circle at 88% 12%, rgba(99, 102, 241, 0.12), transparent 38%),
+                   radial-gradient(circle at 50% 95%, rgba(16, 185, 129, 0.10), transparent 42%);
+      --surface: rgba(255, 255, 255, 0.88);
+      --surface-solid: #ffffff;
+      --surface-hover: #ffffff;
+      --border: rgba(148, 163, 184, 0.28);
+      --border-strong: rgba(100, 116, 139, 0.42);
+      --text: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 12px 32px -12px rgba(15, 23, 42, 0.12);
+      --shadow-lg: 0 22px 44px -16px rgba(15, 23, 42, 0.18);
+      --pill-bg: rgba(15, 23, 42, 0.05);
+      --pill-text: #334155;
+      --accent-msa: #4f46e5;
+      --accent-msa-soft: rgba(79, 70, 229, 0.10);
+      --accent-db: #059669;
+      --accent-db-soft: rgba(5, 150, 105, 0.10);
+      --accent-net: #0284c7;
+      --accent-net-soft: rgba(2, 132, 199, 0.10);
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --bg-accent: radial-gradient(circle at 12% 10%, rgba(56, 189, 248, 0.14), transparent 38%),
+                   radial-gradient(circle at 88% 12%, rgba(129, 140, 248, 0.14), transparent 40%),
+                   radial-gradient(circle at 50% 95%, rgba(16, 185, 129, 0.10), transparent 44%);
+      --surface: rgba(15, 23, 42, 0.82);
+      --surface-solid: #0f172a;
+      --surface-hover: rgba(30, 41, 59, 0.92);
+      --border: rgba(148, 163, 184, 0.18);
+      --border-strong: rgba(148, 163, 184, 0.34);
+      --text: #f1f5f9;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.28);
+      --shadow-md: 0 14px 36px -14px rgba(0, 0, 0, 0.48);
+      --shadow-lg: 0 24px 48px -16px rgba(0, 0, 0, 0.65);
+      --pill-bg: rgba(148, 163, 184, 0.12);
+      --pill-text: #cbd5e1;
+      --accent-msa: #818cf8;
+      --accent-msa-soft: rgba(129, 140, 248, 0.16);
+      --accent-db: #34d399;
+      --accent-db-soft: rgba(52, 211, 153, 0.16);
+      --accent-net: #38bdf8;
+      --accent-net-soft: rgba(56, 189, 248, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+    }
+
+    body {
+      font-family: "LXGW WenKai", "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background-color: var(--bg);
+      background-image: var(--bg-accent);
+      background-attachment: fixed;
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 1.08rem;
+      letter-spacing: -0.01em;
+    }
+
+    .brand img {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+    }
+
+    .topbar-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+    }
+
+    .topbar-link {
+      text-decoration: none;
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+      font-weight: 500;
+      padding: 0.42rem 0.78rem;
+      border-radius: 0.55rem;
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+
+    .topbar-link:hover {
+      background: var(--pill-bg);
+      color: var(--text);
+    }
+
+    .theme-toggle {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-solid);
+      color: var(--text-secondary);
+      width: 36px;
+      height: 36px;
+      border-radius: 0.6rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: border-color 0.18s ease, color 0.18s ease, transform 0.15s ease;
+      margin-left: 0.35rem;
+    }
+
+    .theme-toggle:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+      transform: translateY(-1px);
+    }
+
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 3.5rem 1.5rem 4rem;
+    }
+
+    .hero {
+      text-align: center;
+      max-width: 740px;
+      margin: 0 auto 3.25rem;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--accent-net);
+      background: var(--accent-net-soft);
+      padding: 0.32rem 0.85rem;
+      border-radius: 999px;
+      margin-bottom: 1.1rem;
+      letter-spacing: 0.02em;
+    }
+
+    .hero h1 {
+      margin: 0 0 0.9rem;
+      font-size: clamp(2rem, 4.2vw, 2.85rem);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      font-weight: 800;
+    }
+
+    .hero p {
+      margin: 0 auto 1.75rem;
+      font-size: 1.06rem;
+      color: var(--text-secondary);
+      max-width: 620px;
+    }
+
+    .stats-bar {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem;
+    }
+
+    .stat-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .stat-chip strong {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.5rem;
+    }
+
+    .module-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      text-decoration: none;
+      color: inherit;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 1.25rem;
+      padding: 1.75rem;
+      box-shadow: var(--shadow-md);
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.22s ease,
+                  border-color 0.22s ease,
+                  background-color 0.22s ease;
+      overflow: hidden;
+    }
+
+    .module-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: var(--card-accent);
+      opacity: 0.9;
+    }
+
+    .module-card:hover {
+      transform: translateY(-5px);
+      background: var(--surface-hover);
+      border-color: var(--card-accent);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .module-card:focus-visible {
+      outline: 2px solid var(--card-accent);
+      outline-offset: 3px;
+    }
+
+    .card-msa { --card-accent: var(--accent-msa); --card-soft: var(--accent-msa-soft); }
+    .card-db  { --card-accent: var(--accent-db);  --card-soft: var(--accent-db-soft); }
+    .card-net { --card-accent: var(--accent-net); --card-soft: var(--accent-net-soft); }
+
+    .card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .card-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 0.9rem;
+      background: var(--card-soft);
+      color: var(--card-accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .card-badge {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--card-accent);
+      background: var(--card-soft);
+      padding: 0.28rem 0.7rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .card-title {
+      margin: 0 0 0.35rem;
+      font-size: 1.32rem;
+      font-weight: 750;
+      line-height: 1.3;
+    }
+
+    .card-subtitle {
+      margin: 0 0 1rem;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    .card-desc {
+      margin: 0 0 1.25rem;
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+      flex: 1;
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      color: var(--pill-text);
+      background: var(--pill-bg);
+      padding: 0.25rem 0.62rem;
+      border-radius: 0.45rem;
+      font-weight: 500;
+    }
+
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--card-accent);
+    }
+
+    .card-arrow {
+      display: inline-flex;
+      align-items: center;
+      transition: transform 0.2s ease;
+    }
+
+    .module-card:hover .card-arrow {
+      transform: translateX(4px);
+    }
+
+    .tips-panel {
+      margin-top: 2.5rem;
+      padding: 1.25rem 1.5rem;
+      border-radius: 1rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .tips-panel strong {
+      color: var(--text);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.4rem 1.5rem;
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    footer a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    footer a:hover {
+      color: var(--text);
+      text-decoration: underline;
+    }
+
+    @media (max-width: 980px) {
+      .cards-grid {
+        grid-template-columns: 1fr;
+        max-width: 640px;
+        margin: 0 auto;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .topbar-inner {
+        padding: 0.75rem 1rem;
+      }
+
+      .topbar-link {
+        display: none;
+      }
+
+      main {
+        padding: 2.25rem 1rem 3rem;
+      }
+
+      .module-card {
+        padding: 1.4rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./">
+        <img src="./favicon.svg" alt="Final Helper 图标">
+        <span>Final Helper</span>
+      </a>
+      <nav class="topbar-nav" aria-label="课程快捷导航">
+        <a class="topbar-link" href="./multivariate/">多元统计分析</a>
+        <a class="topbar-link" href="./db/">数据库系统概念</a>
+        <a class="topbar-link" href="./network/">计算机网络</a>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换明暗主题" title="切换明暗主题">
+          <svg id="iconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="iconMoon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">MyST Book · 期末复习整合站点</div>
+      <h1>期末复习习题与解析导航</h1>
+      <p>
+        一站式整合三门核心课程的中文习题集与详细解析。点击下方任意模块即可进入对应的 MyST Book，阅读时也可通过顶部菜单栏随时切换课程。
+      </p>
+      <div class="stats-bar">
+        <span class="stat-chip"><strong>3</strong> 门核心课程</span>
+        <span class="stat-chip"><strong>30</strong> 个完整章节</span>
+        <span class="stat-chip"><strong>1,226</strong> 道习题与解析</span>
+      </div>
+    </section>
+
+    <section class="cards-grid" aria-label="课程模块列表">
+      <a class="module-card card-msa" href="./multivariate/">
+        <div class="card-header">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3v18h18"></path>
+              <path d="m7 15 4-4 3 3 6-7"></path>
+              <circle cx="11" cy="11" r="1"></circle>
+              <circle cx="14" cy="14" r="1"></circle>
+              <circle cx="20" cy="7" r="1"></circle>
+            </svg>
+          </div>
+          <span class="card-badge">12 章 · 380 题</span>
+        </div>
+        <h2 class="card-title">实用多元统计分析</h2>
+        <p class="card-subtitle">Johnson &amp; Wichern 第 6 版章末习题</p>
+        <p class="card-desc">
+          覆盖矩阵代数、多元正态分布、均值向量推断、MANOVA、多元回归、主成分、因子分析、典型相关、判别分类与聚类分析全部 12 章习题与推导解答。
+        </p>
+        <div class="card-tags">
+          <span class="tag">KaTeX 公式</span>
+          <span class="tag">完整推导</span>
+          <span class="tag">随题图表</span>
+        </div>
+        <div class="card-footer">
+          <span>进入多元统计分析 Book</span>
+          <span class="card-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <a class="module-card card-db" href="./db/">
+        <div class="card-header">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+              <path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"></path>
+              <path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"></path>
+            </svg>
+          </div>
+          <span class="card-badge">12 章 · 245 题</span>
+        </div>
+        <h2 class="card-title">数据库系统概念</h2>
+        <p class="card-subtitle">Silberschatz 等第 7 版考纲范围习题</p>
+        <p class="card-desc">
+          对照期末复习考纲筛选整理，涵盖关系模型、SQL、E-R 设计、关系模式规范化、存储与索引、事务、并发控制及恢复系统，每题支持折叠自测与复核订正。
+        </p>
+        <div class="card-tags">
+          <span class="tag">考纲精准筛选</span>
+          <span class="tag">答案默认折叠</span>
+          <span class="tag">逐题复核订正</span>
+        </div>
+        <div class="card-footer">
+          <span>进入数据库系统概念 Book</span>
+          <span class="card-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <a class="module-card card-net" href="./network/">
+        <div class="card-header">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="5" r="3"></circle>
+              <circle cx="5" cy="19" r="3"></circle>
+              <circle cx="19" cy="19" r="3"></circle>
+              <path d="M10.4 7.5 6.6 16.5"></path>
+              <path d="m13.6 7.5 3.8 9"></path>
+              <path d="M8 19h8"></path>
+            </svg>
+          </div>
+          <span class="card-badge">6 章 · 601 题</span>
+        </div>
+        <h2 class="card-title">计算机网络：自顶向下方法</h2>
+        <p class="card-subtitle">Kurose &amp; Ross 第 8 / 9 版前 6 章完整习题</p>
+        <p class="card-desc">
+          包含 148 道复习题、204 道课后习题、41 道支持随机刷题与动态拓扑图的交互式习题，以及 208 道支持即时批改的知识点自测题。
+        </p>
+        <div class="card-tags">
+          <span class="tag">41 道交互题</span>
+          <span class="tag">208 道自测题</span>
+          <span class="tag">版本参数核对</span>
+        </div>
+        <div class="card-footer">
+          <span>进入计算机网络 Book</span>
+          <span class="card-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </span>
+        </div>
+      </a>
+    </section>
+
+    <section class="tips-panel" aria-label="使用提示">
+      <div>
+        <strong>使用提示：</strong>在任意课程的 MyST Book 页面顶部菜单栏中，均可一键返回本导航页或直接跳转至其他课程模块；支持全局搜索与明暗主题切换。
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Final Helper · Built with MyST Markdown &amp; GitHub Pages · </span>
+    <a href="https://github.com/souyerz1440/final-helper" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+  </footer>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const btn = document.getElementById("themeToggle");
+      const sun = document.getElementById("iconSun");
+      const moon = document.getElementById("iconMoon");
+
+      function getInitialTheme() {
+        const saved = localStorage.getItem("final-helper-theme");
+        if (saved === "light" || saved === "dark") return saved;
+        return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+
+      function applyTheme(theme) {
+        root.setAttribute("data-theme", theme);
+        sun.style.display = theme === "dark" ? "block" : "none";
+        moon.style.display = theme === "dark" ? "none" : "block";
+      }
+
+      let current = getInitialTheme();
+      applyTheme(current);
+
+      btn.addEventListener("click", function () {
+        current = current === "dark" ? "light" : "dark";
+        localStorage.setItem("final-helper-theme", current);
+        applyTheme(current);
+      });
+    })();
+  </script>
+</body>
+</html>

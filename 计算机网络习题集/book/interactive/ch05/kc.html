@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>第 5 章 知识点自测</title>
+  <link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+  <div id="app">正在加载知识点自测...</div>
+  <script src="./kc_data.js"></script>
+  <script>
+  (function () {
+    "use strict";
+    const params = new URLSearchParams(window.location.search);
+    const secKey = params.get("sec") || "5.1";
+    const sec = (window.KC_CH05 && window.KC_CH05[secKey]) || window.KC_CH05["5.1"];
+    const LETTERS = "ABCDEFGHIJ";
+
+    let cur = 0;
+    const states = sec.questions.map(q => ({
+      checked: false,
+      correct: false,
+      answer: q.type === "multi" ? [] : q.type === "match" ? q.prompts.map(() => "") : ""
+    }));
+
+    function isFullscreen() {
+      const pDoc = (window.parent && window.parent !== window) ? window.parent.document : null;
+      return !!(document.fullscreenElement || (pDoc && pDoc.fullscreenElement) || (window.frameElement && window.frameElement.dataset.pseudoFs === "1"));
+    }
+    function syncFsBtn() {
+      const btnFs = document.getElementById("btnFs");
+      if (btnFs) btnFs.textContent = isFullscreen() ? "✕ 退出全屏" : "⛶ 全屏答题";
+    }
+    function enterPseudoFs() {
+      const fe = window.frameElement;
+      if (!fe) return;
+      fe.dataset.origStyle = fe.getAttribute("style") || "";
+      fe.dataset.pseudoFs = "1";
+      fe.setAttribute("style", "position:fixed;inset:0;width:100vw;height:100vh;z-index:99999;border:none;border-radius:0;background:#fff;");
+      syncFsBtn();
+    }
+    function exitPseudoFs() {
+      const fe = window.frameElement;
+      if (!fe) return;
+      fe.setAttribute("style", fe.dataset.origStyle || "");
+      fe.dataset.pseudoFs = "0";
+      syncFsBtn();
+    }
+    function toggleFullscreen() {
+      const pDoc = (window.parent && window.parent !== window) ? window.parent.document : null;
+      const fe = window.frameElement;
+      if (!isFullscreen()) {
+        const target = fe || document.documentElement;
+        const req = target.requestFullscreen || target.webkitRequestFullscreen;
+        if (req) {
+          Promise.resolve(req.call(target)).catch(() => enterPseudoFs());
+        } else {
+          enterPseudoFs();
+        }
+      } else {
+        if (fe && fe.dataset.pseudoFs === "1") {
+          exitPseudoFs();
+        } else if (pDoc && pDoc.fullscreenElement) {
+          (pDoc.exitFullscreen || pDoc.webkitExitFullscreen).call(pDoc);
+        } else if (document.fullscreenElement) {
+          (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+        }
+      }
+    }
+
+    function render() {
+      const app = document.getElementById("app");
+      const q = sec.questions[cur];
+      const st = states[cur];
+      const correctCount = states.filter(s => s.correct).length;
+
+      let bodyHtml = "";
+      if (q.img) {
+        bodyHtml += `<div class="diagram-box"><img src="./assets/${q.img}" alt="${q.title}" style="max-width:560px;"></div>`;
+      }
+
+      if (q.type === "single" || q.type === "multi") {
+        const itype = q.type === "multi" ? "checkbox" : "radio";
+        bodyHtml += `<div class="option-list">`;
+        q.options.forEach((opt, i) => {
+          const isPicked = q.type === "multi" ? st.answer.includes(i) : st.answer === i;
+          let cls = "option-item";
+          if (st.checked) {
+            if (opt.correct) cls += " is-correct";
+            else if (isPicked && !opt.correct) cls += " is-wrong";
+          }
+          bodyHtml += `
+            <label class="${cls}">
+              <input type="${itype}" name="qopt" value="${i}" ${isPicked ? "checked" : ""} ${st.checked ? "disabled" : ""}>
+              <span>${opt.text}</span>
+            </label>`;
+        });
+        bodyHtml += `</div>`;
+      } else if (q.type === "match") {
+        bodyHtml += `<div class="match-grid">`;
+        bodyHtml += `<div class="match-legend"><b>备选列表：</b><ul>` +
+          q.choices.map((c, idx) => `<li><b>${LETTERS[idx]}.</b> ${c}</li>`).join("") +
+          `</ul></div>`;
+        q.prompts.forEach((p, idx) => {
+          const picked = st.answer[idx];
+          let cls = "match-row";
+          if (st.checked) {
+            cls += (Number(picked) === q.answers[idx]) ? " is-correct" : " is-wrong";
+          }
+          bodyHtml += `
+            <div class="${cls}">
+              <div class="match-label">${idx + 1}. ${p}</div>
+              <select data-match="${idx}" ${st.checked ? "disabled" : ""}>
+                <option value="">请选择…</option>
+                ${q.choices.map((_, ci) => `<option value="${ci}" ${picked !== "" && Number(picked) === ci ? "selected" : ""}>${LETTERS[ci]}</option>`).join("")}
+              </select>
+            </div>`;
+        });
+        bodyHtml += `</div>`;
+      } else if (q.type === "short") {
+        bodyHtml += `
+          <div class="input-row">
+            <input type="text" id="shortInp" value="${st.answer || ""}" placeholder="${q.placeholder || '请输入答案'}" ${st.checked ? "disabled" : ""} autocomplete="off">
+          </div>`;
+      }
+
+      const typeLabel = q.type === "single" ? "单选题" : q.type === "multi" ? "多选题" : q.type === "match" ? "配对题" : "填空题";
+
+      app.innerHTML = `
+        <div class="widget-header">
+          <h2 class="widget-title">${sec.title}</h2>
+          <div class="btn-group" style="align-items:center;">
+            <span class="badge">已完成正确 ${correctCount} / ${sec.questions.length} 题</span>
+            <button type="button" id="btnFs">${isFullscreen() ? "✕ 退出全屏" : "⛶ 全屏答题"}</button>
+          </div>
+        </div>
+
+        <div class="q-nav">
+          ${sec.questions.map((_, i) => {
+            const c = ["q-pill", i === cur ? "active" : "", states[i].checked ? (states[i].correct ? "correct" : "wrong") : ""].join(" ");
+            return `<button type="button" class="${c}" data-goto="${i}">第 ${i + 1} 题</button>`;
+          }).join("")}
+        </div>
+
+        <div class="q-box">
+          <div class="q-meta">
+            <span><b>${q.title}</b>（${typeLabel}）</span>
+            <span>${cur + 1} / ${sec.questions.length}</span>
+          </div>
+          <div class="q-prompt">${q.prompt}</div>
+          ${bodyHtml}
+          <div class="btn-group">
+            ${!st.checked ? `<button type="button" class="btn-success" id="btnCheck">检查答案</button>` : `<button type="button" class="btn-warn" id="btnRetry">重新作答</button>`}
+            <button type="button" id="btnExp">查看解析</button>
+            <button type="button" id="btnPrev" ${cur === 0 ? "disabled" : ""}>← 上一题</button>
+            <button type="button" id="btnNext" ${cur === sec.questions.length - 1 ? "disabled" : ""}>下一题 →</button>
+          </div>
+          <div id="fb" class="feedback ${st.checked ? (st.correct ? 'ok show' : 'err show') : ''}">
+            ${st.checked ? (st.correct ? `✅ <b>回答正确！</b><br>${q.explanation}` : `❌ <b>回答有误。</b><br>${q.explanation}`) : ""}
+          </div>
+        </div>
+      `;
+
+      app.querySelectorAll("[data-goto]").forEach(btn => {
+        btn.onclick = () => { cur = Number(btn.dataset.goto); render(); };
+      });
+      if (q.type === "single") {
+        app.querySelectorAll('input[name="qopt"]').forEach(el => {
+          el.onchange = () => { st.answer = Number(el.value); };
+        });
+      } else if (q.type === "multi") {
+        app.querySelectorAll('input[name="qopt"]').forEach(el => {
+          el.onchange = () => {
+            const val = Number(el.value);
+            if (el.checked) { if (!st.answer.includes(val)) st.answer.push(val); }
+            else { st.answer = st.answer.filter(x => x !== val); }
+          };
+        });
+      } else if (q.type === "match") {
+        app.querySelectorAll("[data-match]").forEach(sel => {
+          sel.onchange = () => { st.answer[Number(sel.dataset.match)] = sel.value; };
+        });
+      } else if (q.type === "short") {
+        const inp = document.getElementById("shortInp");
+        if (inp) {
+          inp.oninput = () => { st.answer = inp.value; };
+          inp.onkeydown = (e) => { if (e.key === "Enter" && !st.checked) document.getElementById("btnCheck").click(); };
+        }
+      }
+
+      const btnCheck = document.getElementById("btnCheck");
+      if (btnCheck) {
+        btnCheck.onclick = () => {
+          let ok = false;
+          if (q.type === "single") {
+            if (st.answer === "") return showHint("请先选择一个选项。");
+            ok = !!q.options[st.answer]?.correct;
+          } else if (q.type === "multi") {
+            if (!st.answer.length) return showHint("请至少勾选一个选项。");
+            const expected = q.options.map((o, i) => o.correct ? i : -1).filter(i => i >= 0);
+            const sortedUser = [...st.answer].sort((a, b) => a - b);
+            ok = expected.length === sortedUser.length && expected.every((v, i) => v === sortedUser[i]);
+          } else if (q.type === "match") {
+            if (st.answer.some(v => v === "")) return showHint("请完成所有配对项的选择后再提交。");
+            ok = q.answers.every((ans, i) => Number(st.answer[i]) === ans);
+          } else if (q.type === "short") {
+            const raw = String(st.answer || "").trim();
+            if (!raw) return showHint("请先输入答案。");
+            if (q.numeric !== undefined) {
+              const num = Number(raw);
+              ok = Number.isFinite(num) && Math.abs(num - q.numeric) <= (q.tol || 0.015);
+            } else {
+              ok = raw.toLowerCase() === String(q.exact || "").toLowerCase();
+            }
+          }
+          st.checked = true;
+          st.correct = ok;
+          render();
+        };
+      }
+
+      const btnRetry = document.getElementById("btnRetry");
+      if (btnRetry) {
+        btnRetry.onclick = () => {
+          st.checked = false;
+          st.correct = false;
+          st.answer = q.type === "multi" ? [] : q.type === "match" ? q.prompts.map(() => "") : "";
+          render();
+        };
+      }
+
+      document.getElementById("btnExp").onclick = () => {
+        const fb = document.getElementById("fb");
+        fb.className = "feedback info show";
+        fb.innerHTML = `📖 <b>参考解析：</b>${q.explanation}`;
+      };
+      document.getElementById("btnPrev").onclick = () => { if (cur > 0) { cur--; render(); } };
+      document.getElementById("btnNext").onclick = () => { if (cur < sec.questions.length - 1) { cur++; render(); } };
+      const btnFs = document.getElementById("btnFs");
+      if (btnFs) btnFs.onclick = toggleFullscreen;
+    }
+
+    document.addEventListener("fullscreenchange", syncFsBtn);
+    try {
+      if (window.parent && window.parent !== window) {
+        window.parent.document.addEventListener("fullscreenchange", syncFsBtn);
+      }
+    } catch (e) {}
+
+    function showHint(msg) {
+      const fb = document.getElementById("fb");
+      fb.className = "feedback hint show";
+      fb.innerHTML = "💡 " + msg;
+    }
+
+    render();
+  })();
+  </script>
+</body>
+</html>

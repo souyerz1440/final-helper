@@ -1,0 +1,37 @@
+version: 1
+
+extends:
+  - toc.yml
+
+project:
+  title: 计算机网络：自顶向下方法习题与解析
+  description: Kurose 与 Ross《计算机网络：自顶向下方法》（以中文第 8 版为主，参考英文第 9 版）前 6 章复习题、课后习题、交互式习题与知识点自测
+  numbering:
+    equations: false
+  static_files:
+    - LXGWWenKai-Regular.ttf
+    - book/katex
+    - book/interactive
+  exclude:
+    - "_build/**"
+    - ".venv-book/**"
+    - "*.pdf"
+
+site:
+  template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
+  title: 计算机网络：自顶向下方法习题与解析
+  nav:
+    - title: 导航首页
+      url: https://souyerz1440.github.io/final-helper/
+    - title: 多元统计分析
+      url: https://souyerz1440.github.io/final-helper/multivariate/
+    - title: 数据库系统概念
+      url: https://souyerz1440.github.io/final-helper/db/
+    - title: 计算机网络
+      url: /
+  options:
+    folders: true
+    favicon: book/favicon.ico
+    style: book/book.css
+    logo_text: 计算机网络习题集
+    outline_maxdepth: 3

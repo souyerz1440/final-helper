@@ -1,0 +1,35 @@
+---
+title: 第 8 章　主成分
+---
+
+## 习题目录
+
+- [8.1　两个总体主成分与方差贡献](chapter-08/exercise-8-1.md)
+- [8.2　主成分、解释方差与得分](chapter-08/exercise-8-2.md)
+- [8.3　主成分、解释方差与得分](chapter-08/exercise-8-3.md)
+- [8.4　主成分、解释方差与得分](chapter-08/exercise-8-4.md)
+- [8.5　主成分、解释方差与得分](chapter-08/exercise-8-5.md)
+- [8.6　主成分、解释方差与得分](chapter-08/exercise-8-6.md)
+- [8.7　主成分、解释方差与得分](chapter-08/exercise-8-7.md)
+- [8.8　主成分、解释方差与得分](chapter-08/exercise-8-8.md)
+- [8.9　主成分、解释方差与得分](chapter-08/exercise-8-9.md)
+- [8.10　主成分、解释方差与得分](chapter-08/exercise-8-10.md)
+- [8.11　主成分、解释方差与得分](chapter-08/exercise-8-11.md)
+- [8.12　主成分、解释方差与得分](chapter-08/exercise-8-12.md)
+- [8.13　主成分、解释方差与得分](chapter-08/exercise-8-13.md)
+- [8.14　主成分、解释方差与得分](chapter-08/exercise-8-14.md)
+- [8.15　主成分、解释方差与得分](chapter-08/exercise-8-15.md)
+- [8.16　主成分、解释方差与得分](chapter-08/exercise-8-16.md)
+- [8.17　主成分、解释方差与得分](chapter-08/exercise-8-17.md)
+- [8.18　主成分、解释方差与得分](chapter-08/exercise-8-18.md)
+- [8.19　主成分、解释方差与得分](chapter-08/exercise-8-19.md)
+- [8.20　主成分、解释方差与得分](chapter-08/exercise-8-20.md)
+- [8.21　主成分、解释方差与得分](chapter-08/exercise-8-21.md)
+- [8.22　主成分、解释方差与得分](chapter-08/exercise-8-22.md)
+- [8.23　主成分、解释方差与得分](chapter-08/exercise-8-23.md)
+- [8.24　主成分、解释方差与得分](chapter-08/exercise-8-24.md)
+- [8.25　主成分、解释方差与得分](chapter-08/exercise-8-25.md)
+- [8.26　主成分、解释方差与得分](chapter-08/exercise-8-26.md)
+- [8.27　主成分、解释方差与得分](chapter-08/exercise-8-27.md)
+- [8.28　主成分、解释方差与得分](chapter-08/exercise-8-28.md)
+- [8.29　主成分、解释方差与得分](chapter-08/exercise-8-29.md)

@@ -1,0 +1,22 @@
+# Build outputs
+dist/
+_build/
+**/_build/
+
+# Virtual environments & caches
+.venv/
+.venv-book/
+**/.venv-book/
+__pycache__/
+*.py[cod]
+node_modules/
+
+# Reference textbooks & slides (large binary files not used by MyST build)
+*.pdf
+*.ppt
+*.pptx
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/

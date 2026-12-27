@@ -1,0 +1,37 @@
+---
+title: 第 12 章　聚类、距离方法与多维标度变换
+---
+
+## 习题目录
+
+- [12.1　六位总统的二元属性相似系数](chapter-12/exercise-12-1.md)
+- [12.2　层次聚类、K 均值与稳定性](chapter-12/exercise-12-2.md)
+- [12.3　二元变量样本相关的列联表公式](chapter-12/exercise-12-3.md)
+- [12.4　层次聚类、K 均值与稳定性](chapter-12/exercise-12-4.md)
+- [12.5　层次聚类、K 均值与稳定性](chapter-12/exercise-12-5.md)
+- [12.6　层次聚类、K 均值与稳定性](chapter-12/exercise-12-6.md)
+- [12.7　层次聚类、K 均值与稳定性](chapter-12/exercise-12-7.md)
+- [12.8　层次聚类、K 均值与稳定性](chapter-12/exercise-12-8.md)
+- [12.9　层次聚类、K 均值与稳定性](chapter-12/exercise-12-9.md)
+- [12.10　层次聚类、K 均值与稳定性](chapter-12/exercise-12-10.md)
+- [12.11　层次聚类、K 均值与稳定性](chapter-12/exercise-12-11.md)
+- [12.12　层次聚类、K 均值与稳定性](chapter-12/exercise-12-12.md)
+- [12.13　层次聚类、K 均值与稳定性](chapter-12/exercise-12-13.md)
+- [12.14　层次聚类、K 均值与稳定性](chapter-12/exercise-12-14.md)
+- [12.15　层次聚类、K 均值与稳定性](chapter-12/exercise-12-15.md)
+- [12.16　层次聚类、K 均值与稳定性](chapter-12/exercise-12-16.md)
+- [12.17　层次聚类、K 均值与稳定性](chapter-12/exercise-12-17.md)
+- [12.18　多维标度与坐标构形](chapter-12/exercise-12-18.md)
+- [12.19　多维标度与坐标构形](chapter-12/exercise-12-19.md)
+- [12.20　对应分析与低维图](chapter-12/exercise-12-20.md)
+- [12.21　对应分析与低维图](chapter-12/exercise-12-21.md)
+- [12.22　对应分析与低维图](chapter-12/exercise-12-22.md)
+- [12.23　对应分析与低维图](chapter-12/exercise-12-23.md)
+- [12.24　对应分析与低维图](chapter-12/exercise-12-24.md)
+- [12.25　多维标度与坐标构形](chapter-12/exercise-12-25.md)
+- [12.26　层次聚类、K 均值与稳定性](chapter-12/exercise-12-26.md)
+- [12.27　层次聚类、K 均值与稳定性](chapter-12/exercise-12-27.md)
+- [12.28　层次聚类、K 均值与稳定性](chapter-12/exercise-12-28.md)
+- [12.29　层次聚类、K 均值与稳定性](chapter-12/exercise-12-29.md)
+- [12.30　增益曲线与投放决策](chapter-12/exercise-12-30.md)
+- [12.31　模型聚类、类别与 BIC](chapter-12/exercise-12-31.md)
