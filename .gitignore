@@ -13,9 +13,9 @@ node_modules/
 
 # Reference textbooks & slides (large binary files not used by MyST build)
 *.pdf
-!fineng-practice/dist/materials/*.pdf
 *.ppt
 *.pptx
+fineng-practice/dist/materials/
 
 # OS / Editor files
 .DS_Store

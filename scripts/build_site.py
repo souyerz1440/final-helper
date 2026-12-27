@@ -127,7 +127,7 @@ def build_site(
         if not (src_dir / "index.html").is_file():
             raise FileNotFoundError(f"Expected static app index.html not found: {src_dir / 'index.html'}")
         print(f"\n=== [{slug}] {app['src']} (static app) ===", flush=True)
-        shutil.copytree(src_dir, output_dir / slug)
+        shutil.copytree(src_dir, output_dir / slug, ignore=shutil.ignore_patterns("materials"))
 
     print(f"\nSuccessfully assembled integrated site in: {output_dir}", flush=True)
 
