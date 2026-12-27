@@ -6,6 +6,7 @@
 - **实用多元统计分析**（12 章 · 380 题）：`https://souyerz1440.github.io/final-helper/multivariate/`
 - **数据库系统概念**（12 章 · 245 题）：`https://souyerz1440.github.io/final-helper/db/`
 - **计算机网络：自顶向下方法**（6 章 · 601 题，含 41 道交互题与 208 道自测题）：`https://souyerz1440.github.io/final-helper/network/`
+- **金工练习室**（金融工程第 1–8 章 · 81 类参数化计算题 + 26 组概念辨析 + 89 道自测题）：`https://souyerz1440.github.io/final-helper/fineng/`
 
 每本 MyST Book 顶部菜单栏均已配置跨模块导航，支持随时返回导航首页或切换其他课程模块。
 

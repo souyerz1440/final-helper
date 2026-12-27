@@ -32,6 +32,8 @@
       --accent-db-soft: rgba(5, 150, 105, 0.10);
       --accent-net: #0284c7;
       --accent-net-soft: rgba(2, 132, 199, 0.10);
+      --accent-fin: #d97706;
+      --accent-fin-soft: rgba(217, 119, 6, 0.11);
     }
 
     [data-theme="dark"] {
@@ -58,6 +60,8 @@
       --accent-db-soft: rgba(52, 211, 153, 0.16);
       --accent-net: #38bdf8;
       --accent-net-soft: rgba(56, 189, 248, 0.16);
+      --accent-fin: #fbbf24;
+      --accent-fin-soft: rgba(251, 191, 36, 0.16);
     }
 
     * {
@@ -233,7 +237,7 @@
 
     .cards-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 1.5rem;
     }
 
@@ -279,6 +283,7 @@
     .card-msa { --card-accent: var(--accent-msa); --card-soft: var(--accent-msa-soft); }
     .card-db  { --card-accent: var(--accent-db);  --card-soft: var(--accent-db-soft); }
     .card-net { --card-accent: var(--accent-net); --card-soft: var(--accent-net-soft); }
+    .card-fin { --card-accent: var(--accent-fin); --card-soft: var(--accent-fin-soft); }
 
     .card-header {
       display: flex;
@@ -443,6 +448,7 @@
         <a class="topbar-link" href="./multivariate/">多元统计分析</a>
         <a class="topbar-link" href="./db/">数据库系统概念</a>
         <a class="topbar-link" href="./network/">计算机网络</a>
+        <a class="topbar-link" href="./fineng/">金工练习室</a>
         <button class="theme-toggle" id="themeToggle" type="button" aria-label="切换明暗主题" title="切换明暗主题">
           <svg id="iconSun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none">
             <circle cx="12" cy="12" r="4"></circle>
@@ -461,12 +467,12 @@
       <div class="eyebrow">MyST Book · 期末复习整合站点</div>
       <h1>期末复习习题与解析导航</h1>
       <p>
-        一站式整合三门核心课程的中文习题集与详细解析。点击下方任意模块即可进入对应的 MyST Book，阅读时也可通过顶部菜单栏随时切换课程。
+        一站式整合四门核心课程的中文习题集、解析与交互式练习室。点击下方任意模块即可进入学习。
       </p>
       <div class="stats-bar">
-        <span class="stat-chip"><strong>3</strong> 门核心课程</span>
-        <span class="stat-chip"><strong>30</strong> 个完整章节</span>
-        <span class="stat-chip"><strong>1,226</strong> 道习题与解析</span>
+        <span class="stat-chip"><strong>4</strong> 门核心课程</span>
+        <span class="stat-chip"><strong>38</strong> 个完整章节</span>
+        <span class="stat-chip"><strong>1,380+</strong> 道习题与自测</span>
       </div>
     </section>
 
@@ -563,6 +569,38 @@
         </div>
         <div class="card-footer">
           <span>进入计算机网络 Book</span>
+          <span class="card-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <a class="module-card card-fin" href="./fineng/">
+        <div class="card-header">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 17 9 11l4 4 8-8"></path>
+              <path d="M17 7h4v4"></path>
+              <path d="M3 21h18"></path>
+            </svg>
+          </div>
+          <span class="card-badge">8 章 · 81 类计算 + 89 自测</span>
+        </div>
+        <h2 class="card-title">金工练习室</h2>
+        <p class="card-subtitle">金融工程学 第 1–8 章参数化交互练习</p>
+        <p class="card-desc">
+          覆盖无套利定价、外汇/利率/股指/商品期货、互换估值、二叉树与 Black-Scholes 期权定价，支持随机变式出题、26 组概念辨析、随堂测验与公式速查。
+        </p>
+        <div class="card-tags">
+          <span class="tag">参数化刷题</span>
+          <span class="tag">概念辨析</span>
+          <span class="tag">随堂自测</span>
+        </div>
+        <div class="card-footer">
+          <span>进入金工练习室</span>
           <span class="card-arrow" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M5 12h14"></path>

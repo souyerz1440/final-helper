@@ -1,0 +1,1 @@
+{"name":"fineng-practice-lab","private":true,"type":"module","scripts":{"test":"node checks.mjs","start":"python -m http.server 5180 --bind 127.0.0.1 --directory dist"}}

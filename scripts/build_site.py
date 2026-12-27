@@ -18,6 +18,10 @@ MODULES = [
     {"slug": "network", "dir": "计算机网络习题集"},
 ]
 
+STATIC_APPS = [
+    {"slug": "fineng", "src": "fineng-practice/dist"},
+]
+
 
 def resolve_book_command(override: str | None) -> list[str]:
     if override:
@@ -115,6 +119,15 @@ def build_site(
         if slug == "network":
             rewritten = rewrite_interactive_paths(target_dir, module_base_url)
             print(f"Rewrote /interactive/ iframe paths in {rewritten} files for {module_base_url}.", flush=True)
+
+    # 3. Copy standalone static web apps (e.g. fineng-practice)
+    for app in STATIC_APPS:
+        slug = app["slug"]
+        src_dir = ROOT / app["src"]
+        if not (src_dir / "index.html").is_file():
+            raise FileNotFoundError(f"Expected static app index.html not found: {src_dir / 'index.html'}")
+        print(f"\n=== [{slug}] {app['src']} (static app) ===", flush=True)
+        shutil.copytree(src_dir, output_dir / slug)
 
     print(f"\nSuccessfully assembled integrated site in: {output_dir}", flush=True)
 

@@ -1,5 +1,5 @@
 # Build outputs
-dist/
+/dist/
 _build/
 **/_build/
 
@@ -13,6 +13,7 @@ node_modules/
 
 # Reference textbooks & slides (large binary files not used by MyST build)
 *.pdf
+!fineng-practice/dist/materials/*.pdf
 *.ppt
 *.pptx
 
@@ -20,3 +21,4 @@ node_modules/
 .DS_Store
 Thumbs.db
 .vscode/
+.openai/
