@@ -32,3 +32,13 @@ article .katex-display, article table {
   overflow-x: auto;
 }
 
+article details {
+  margin-top: 1.25rem;
+  border-radius: 0.5rem;
+}
+
+article details > summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+

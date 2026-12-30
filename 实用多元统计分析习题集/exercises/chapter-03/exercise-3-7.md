@@ -25,6 +25,8 @@ $$
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 以 $\bar x$ 为中心画图。若 $Se_i=\lambda_i e_i$，将 $x-\bar x$ 投影到各 $e_i$ 后，区域可写为 $\sum_i z_i^2/\lambda_i\le1$，半轴长是 $\sqrt{\lambda_i}$。
 
 | 矩阵 | 长半轴 | 短半轴 | 方向 |
@@ -36,5 +38,7 @@ $$
 ![同一广义方差的两个实心椭圆和一个圆](../assets/figures/plot-3-7-covariance-ellipsoids.png)
 
 三者的 $|S|$ 都是 9，面积均为 $\pi\sqrt{|S|}=3\pi$。改变协方差的符号可改变方向，而相同面积仍允许不同形状。
+
+::::
 
 **来源**　中文教材 PDF 第 123 页 · 英文教材 PDF 第 88 页 · 英文解答 PDF 第 47 页

@@ -25,6 +25,8 @@ $$
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 特征方程为 $(1-\lambda)(-2-\lambda)-4=(\lambda-2)(\lambda+3)=0$。在 $\lambda_1=2$ 时有 $e_{11}=2e_{12}$，在 $\lambda_2=-3$ 时有 $e_{22}=-2e_{21}$。取单位向量
 $e_1=(2,1)^{\mathsf T}/\sqrt5$、$e_2=(1,-2)^{\mathsf T}/\sqrt5$。
 
@@ -34,5 +36,7 @@ A=2e_1e_1^{\mathsf T}-3e_2e_2^{\mathsf T}
 =\frac25\begin{bmatrix}4&2\\2&1\end{bmatrix}
 -\frac35\begin{bmatrix}1&-2\\-2&4\end{bmatrix}.
 $$
+
+::::
 
 **来源**　中文教材 PDF 第 91 页 · 英文教材 PDF 第 147 页 · 英文解答 PDF 第 30 页

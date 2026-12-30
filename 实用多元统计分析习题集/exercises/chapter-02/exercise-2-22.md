@@ -21,6 +21,8 @@ $$
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 ### （a）左侧 Gram 矩阵
 
 $AA^{\mathsf T}=\begin{bmatrix}144&-12\\-12&126\end{bmatrix}$。求行列式得特征方程 $(\lambda-150)(\lambda-120)=0$。单位特征向量可取 $u_1=(2,-1)^{\mathsf T}/\sqrt5$、$u_2=(1,2)^{\mathsf T}/\sqrt5$。
@@ -39,5 +41,7 @@ $$
 A=U\begin{bmatrix}\sqrt{150}&0&0\\0&\sqrt{120}&0\end{bmatrix}V^{\mathsf T}.
 $$
 这三列的作用依次为 $Av_1=\sqrt{150}u_1$、$Av_2=\sqrt{120}u_2$、$Av_3=0$。
+
+::::
 
 **来源**　中文教材 PDF 第 92 页 · 英文教材 PDF 第 148 页 · 英文解答 PDF 第 35 页

@@ -11,13 +11,11 @@ short_title: 10.3 标准化后典型相关保持不变
 
 ## 答案与解析
 
-### 中文推导
+::::{dropdown} 查看参考答案与解析
 
 设 $\mathbf{D}_1 = \mathbf{V}_{11}^{1/2}$、$\mathbf{D}_2 = \mathbf{V}_{22}^{1/2}$。由 $\mathbf{X}^{(j)} = \boldsymbol{\mu}^{(j)} + \mathbf{D}_j \mathbf{Z}^{(j)}$（$j = 1, 2$），以 $\tilde{\mathbf{a}}_i = \mathbf{D}_1 \mathbf{a}_i$ 和 $\tilde{\mathbf{b}}_i = \mathbf{D}_2 \mathbf{b}_i$ 为标准化数据的系数，得到新典型变量 $U_i^* = U_i - \mathbf{a}_i^{\mathsf T}\boldsymbol{\mu}^{(1)}$ 和 $V_i^* = V_i - \mathbf{b}_i^{\mathsf T}\boldsymbol{\mu}^{(2)}$。
 
 减去常数不改变方差、协方差和相关性。由于 $\mathbf{D}_1$、$\mathbf{D}_2$ 可逆，两个尺度上可选系数一一对应，所以最大相关系数以及后续根都保持原值。
-
-### 参考解答
 
 由 $\mathbf{Z}^{(1)} = \mathbf{V}_{11}^{-1/2}(\mathbf{X}^{(1)} - \boldsymbol{\mu}^{(1)})$ 与 $\mathbf{Z}^{(2)} = \mathbf{V}_{22}^{-1/2}(\mathbf{X}^{(2)} - \boldsymbol{\mu}^{(2)})$，标准化变量组的协方差矩阵即原变量组的相关矩阵：
 
@@ -41,5 +39,7 @@ U_i^* = \mathbf{a}_i'\mathbf{V}_{11}^{1/2}\mathbf{Z}^{(1)} = U_i - \mathbf{a}_i'
 $$
 
 （仅与原典型变量相差一个常数项，具有完全相同的方差 $1$ 与相关性结构）。
+
+::::
 
 **来源**　中文教材 PDF 第 453 页 · 英文教材 PDF 第 572 页

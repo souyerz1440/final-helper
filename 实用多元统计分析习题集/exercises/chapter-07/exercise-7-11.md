@@ -11,15 +11,7 @@ short_title: 7.11 最小二乘、多元回归与诊断
 
 ## 答案与解析
 
-### 解题思路
-
-建立 $Y=ZB+E$，含截距时给 Z 加一列 1。最小二乘满足 $Z^{\mathsf T}Z \hat{B}=Z^{\mathsf T}Y$，拟合值为 $Z\hat{B}$，残差为 $Y-Z\hat{B}$。用残差交叉乘积 $\hat{E}^{\mathsf T}\hat{E}$ 和误差自由度评估拟合。
-
-需要比较约简模型时，用两模型的残差平方和或残差平方和矩阵构造 F 或 Wilks 检验。点预测为 $z_{0}^{\mathsf T}\hat{B}$。均值响应的方差乘数为 $z_{0}^{\mathsf T}(Z^{\mathsf T}Z)^{-1}z_{0}$，新观测的预测区间或椭圆要再加 1。
-
-对题目要求的残差分析，查看 Q–Q 图、残差对拟合值图和记录顺序图。用杠杆值辅助寻找对回归面影响较大的观测，再说明保留或剔除对拟合和预测的影响。
-
-### 参考解答
+::::{dropdown} 查看参考答案与解析
 
 证明参照结论 7.10，将 $\boldsymbol{\Sigma}^{-1}$ 换成任意正定阵 $\mathbf{A}$。
 
@@ -54,5 +46,7 @@ $$
 $$
 
 其中 $\mathbf{c}_j'$ 是矩阵 $\mathbf{Z}(\hat{\mathbf{B}} - \mathbf{B})$ 的第 $j$ 行。因为 $\mathbf{A}$ 正定，每项 $\mathbf{c}_j'\mathbf{A}\mathbf{c}_j \geqslant 0$，且当且仅当 $\mathbf{Z}(\hat{\mathbf{B}} - \mathbf{B}) = \mathbf{0}$ 时等号成立；当 $\mathbf{Z}$ 列满秩时即唯一地要求 $\mathbf{B} = \hat{\mathbf{B}}$。因此对任意正定阵 $\mathbf{A}$，使平方统计距离之和达到极小的最优选择均为 $\hat{\mathbf{B}} = (\mathbf{Z}'\mathbf{Z})^{-1}\mathbf{Z}'\mathbf{Y}$。
+
+::::
 
 **来源**　中文教材 PDF 第 339 页 · 英文教材 PDF 第 427 页 · 英文解答 PDF 第 145 页

@@ -64,10 +64,12 @@ $$
 
 ## 答案与解析
 
-### 中文推导
+::::{dropdown} 查看参考答案与解析
 
 原分离量为 $\sum_{i=1}^{g}(\boldsymbol{\mu}_i - \bar{\boldsymbol{\mu}})^{\mathsf T}\boldsymbol{\Sigma}^{-1}(\boldsymbol{\mu}_i - \bar{\boldsymbol{\mu}})$。把每项写成迹并求和，得到 $\operatorname{tr}(\boldsymbol{\Sigma}^{-1/2}\boldsymbol{B}_{\mu}\boldsymbol{\Sigma}^{-1/2})$。该矩阵的迹是特征值之和，零根没有贡献。
 
 仅留前 $r$ 个白化后的正交判别方向时，分离量为 $\sum_{j=1}^{r} \boldsymbol{q}_j^{\mathsf T}(\boldsymbol{\Sigma}^{-1/2}\boldsymbol{B}_{\mu}\boldsymbol{\Sigma}^{-1/2})\boldsymbol{q}_j = \sum_{j=1}^{r}\lambda_j$。每个方向的贡献就是其对应特征值。
+
+::::
 
 **来源**　中文教材 PDF 第 521 页 · 英文教材 PDF 第 660 页

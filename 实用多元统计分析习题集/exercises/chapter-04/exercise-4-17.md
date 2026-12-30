@@ -23,11 +23,15 @@ $$
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 令 $V_1=(X_1+\cdots+X_5)/5$，$V_2=X_1-X_2+X_3-X_4+X_5$。因为不同 $X_i$ 独立，任意系数向量 $a,b$ 给出
 $\operatorname{Cov}(\sum_i a_iX_i,\sum_i b_iX_i)=(\sum_i a_ib_i)\Sigma$。
 
 - $V_1$ 的系数和为 1，平方和为 $5/25$，故 $E(V_1)=\mu$、$\operatorname{Cov}(V_1)=\Sigma/5$。
 - $V_2$ 的系数和为 1，平方和为 5，故 $E(V_2)=\mu$、$\operatorname{Cov}(V_2)=5\Sigma$。
 - 对应系数乘积之和为 $(1-1+1-1+1)/5=1/5$，故 $\operatorname{Cov}(V_1,V_2)=\Sigma/5$。
+
+::::
 
 **来源**　中文教材 PDF 第 169 页 · 英文教材 PDF 第 209 页 · 英文解答 PDF 第 57 页

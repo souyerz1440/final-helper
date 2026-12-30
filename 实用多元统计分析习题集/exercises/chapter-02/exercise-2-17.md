@@ -13,8 +13,10 @@ short_title: 2.17 正定矩阵的特征值为正
 
 ## 答案与解析
 
-### 中文推导
+::::{dropdown} 查看参考答案与解析
 
 设 $Ae=\lambda e$，$e\ne 0$。左乘 $e^{\mathsf T}$ 得 $\lambda =e^{\mathsf T}Ae/(e^{\mathsf T}e)$。分子由正定性严格为正，分母是非零向量的长度平方，故 $\lambda >0$。
+
+::::
 
 **来源**　中文教材 PDF 第 92 页 · 英文教材 PDF 第 148 页

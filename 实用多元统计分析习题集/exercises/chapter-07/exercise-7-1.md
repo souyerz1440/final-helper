@@ -17,7 +17,7 @@ short_title: 7.1 一元线性回归的拟合值与残差
 
 ## 答案与解析
 
-### 中文推导
+::::{dropdown} 查看参考答案与解析
 
 含截距模型的最小二乘斜率为 $\sum (z_{i}-\bar{z})(y_{i}-\bar{y})/\sum (z_{i}-\bar{z})^{2}=1.26667$。由 $\hat{\beta}_{0}=\bar{y}-\hat{\beta}_{1}\bar{z}$ 得截距 $-0.66667$。
 
@@ -32,8 +32,6 @@ short_title: 7.1 一元线性回归的拟合值与残差
 
 残差平方和为 $\sum e_{i}^{2}=101.467$。代回正规方程可验证 $\sum e_{i}=\sum z_{i}e_{i}=0$。
 
-### 参考解答
-
 $$
 \hat{\boldsymbol{\beta}} = (\mathbf{Z}'\mathbf{Z})^{-1}\mathbf{Z}'\mathbf{y} = \frac{1}{120}\begin{bmatrix} 120 & -10 \\ -10 & 1 \end{bmatrix}\begin{bmatrix} 72 \\ 872 \end{bmatrix} = \frac{1}{15}\begin{bmatrix} -10 \\ 19 \end{bmatrix} = \begin{bmatrix} -0.667 \\ 1.267 \end{bmatrix}
 $$
@@ -45,5 +43,7 @@ $$
 残差平方和为 $\hat{\boldsymbol{\varepsilon}}'\hat{\boldsymbol{\varepsilon}} = 101.467$。
 
 拟合方程为 $\hat{y} = -0.667 + 1.267z_{1}$。
+
+::::
 
 **来源**　中文教材 PDF 第 337 页 · 英文教材 PDF 第 425 页 · 英文解答 PDF 第 140 页

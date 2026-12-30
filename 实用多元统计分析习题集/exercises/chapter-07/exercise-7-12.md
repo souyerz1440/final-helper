@@ -25,7 +25,7 @@ $$
 
 ## 答案与解析
 
-### 参考解答
+::::{dropdown} 查看参考答案与解析
 
 按 $Z=(Z_1,Z_2)^\top$ 分块，$\Sigma_{ZZ}=\begin{bmatrix}2&1\\1&1\end{bmatrix}$，$\sigma_{ZY}=(3,1)^\top$，$\mu_Z=(3,-2)^\top$。
 
@@ -44,5 +44,7 @@ $$
 \qquad
 \rho_{Y Z_1\cdot Z_2}=\frac{2}{\sqrt{8}\sqrt{1}}=\frac{1}{\sqrt{2}}\approx0.7071.
 $$
+
+::::
 
 **来源**　中文教材 PDF 第 340 页 · 英文教材 PDF 第 427 页 · 英文解答 PDF 第 146 页

@@ -55,15 +55,7 @@ short_title: 7.22 最小二乘、多元回归与诊断
 
 ## 答案与解析
 
-### 解题思路
-
-建立 $Y=ZB+E$，含截距时给 Z 加一列 1。最小二乘满足 $Z^{\mathsf T}Z \hat{B}=Z^{\mathsf T}Y$，拟合值为 $Z\hat{B}$，残差为 $Y-Z\hat{B}$。用残差交叉乘积 $\hat{E}^{\mathsf T}\hat{E}$ 和误差自由度评估拟合。
-
-需要比较约简模型时，用两模型的残差平方和或残差平方和矩阵构造 F 或 Wilks 检验。点预测为 $z_{0}^{\mathsf T}\hat{B}$。均值响应的方差乘数为 $z_{0}^{\mathsf T}(Z^{\mathsf T}Z)^{-1}z_{0}$，新观测的预测区间或椭圆要再加 1。
-
-对题目要求的残差分析，查看 Q–Q 图、残差对拟合值图和记录顺序图。用杠杆值辅助寻找对回归面影响较大的观测，再说明保留或剔除对拟合和预测的影响。
-
-### 参考解答
+::::{dropdown} 查看参考答案与解析
 
 **（a）（i）** 优势侧桡骨（DomRadius）对四个预测变量的完整回归方程为
 $$\widehat{\mathrm{DomRadius}} = 0.103 + 0.276\,\mathrm{DomHumerus} - 0.165\,\mathrm{Humerus} + 0.357\,\mathrm{DomUlna} + 0.407\,\mathrm{Ulna}.$$
@@ -132,5 +124,7 @@ $$\hat{\mathbf{E}}_1'\hat{\mathbf{E}}_1 = \begin{bmatrix} 0.127175 & 0.064903 \\
 - **约简模型**（仅含两侧尺骨，$r = 2$）：$|\hat{\boldsymbol{\Sigma}}_1| = 9.708 \times 10^{-6}$，$\mathrm{AIC} = 25\ln(9.708 \times 10^{-6}) + 2(2)(3) = -276.56$。
 
 全模型的 AIC 值更小，从 AIC 准则看全模型优于仅保留两侧尺骨的约简模型。
+
+::::
 
 **来源**　中文教材 PDF 第 342 页 · 英文教材 PDF 第 430 页 · 英文解答 PDF 第 153 页

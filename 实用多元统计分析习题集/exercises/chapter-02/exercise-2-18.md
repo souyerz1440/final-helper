@@ -13,10 +13,14 @@ short_title: 2.18 正定二次型的等距椭圆
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 令 $A=\begin{bmatrix}4&-\sqrt2\\-\sqrt2&3\end{bmatrix}$。特征方程 $(4-\lambda)(3-\lambda)-2=0$ 给出特征值 2、5；单位方向为 $e_1=(1,\sqrt2)^{\mathsf T}/\sqrt3$ 与 $e_2=(\sqrt2,-1)^{\mathsf T}/\sqrt3$。在对应坐标 $z_i=e_i^{\mathsf T}x$ 下，轮廓为 $2z_1^2+5z_2^2=c^2$。
 
 因此长、短半轴依次为 $c/\sqrt2,c/\sqrt5$，全轴长是它们的两倍。$c^2=1$ 时取 $c=1$，$c^2=4$ 时取 $c=2$。增大 $c^2$ 时，椭圆以原点为中心等比放大，轴向保持不变。
 
 ![两个正定二次型等距轮廓及其主轴](../assets/figures/plot-2-18-quadratic-ellipses.png)
+
+::::
 
 **来源**　中文教材 PDF 第 92 页 · 英文教材 PDF 第 148 页 · 英文解答 PDF 第 32 页

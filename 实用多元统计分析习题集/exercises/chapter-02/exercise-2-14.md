@@ -15,11 +15,9 @@ short_title: 2.14 正交相似变换保持特征值
 
 ## 答案与解析
 
-### 中文推导
+::::{dropdown} 查看参考答案与解析
 
 $Q^{\mathsf T}AQ-\lambda I=Q^{\mathsf T}(A-\lambda I)Q$。取行列式得 $\operatorname{det}(Q^{\mathsf T}AQ-\lambda I)=\operatorname{det}(A-\lambda I)$，因为 $\operatorname{det}(Q)^{2}=1$。两个特征多项式相同，所以特征值及代数重数均相同。若 $Ae=\lambda e$，则 $Q^{\mathsf T}e$ 是变换后的对应特征向量。
-
-### 参考解答
 
 令 $\lambda$ 为 $A$ 的特征值，则 $0 = |A - \lambda I|$。若 $Q$ 正交，按习题 2.13 有 $Q'Q = I$ 和 $|Q'||Q| = 1$。利用结论 2A.11（e）可写成
 
@@ -28,5 +26,7 @@ $$
 $$
 
 从而，若 $Q$ 正交，$\lambda$ 也是 $Q^\top A Q$ 的特征值。
+
+::::
 
 **来源**　中文教材 PDF 第 92 页 · 英文教材 PDF 第 147 页 · 英文解答 PDF 第 32 页

@@ -21,6 +21,8 @@ $$
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 ### （a）右侧 Gram 矩阵
 
 $A^{\mathsf T}A=\begin{bmatrix}9&1\\1&9\end{bmatrix}$，所以特征值为 10 和 8，对应 $v_1=(1,1)^{\mathsf T}/\sqrt2$ 和 $v_2=(1,-1)^{\mathsf T}/\sqrt2$。
@@ -37,5 +39,7 @@ A=U\begin{bmatrix}\sqrt{10}&0\\0&\sqrt8\\0&0\end{bmatrix}V^{\mathsf T}
 =\sqrt{10}u_1v_1^{\mathsf T}+\sqrt8u_2v_2^{\mathsf T}.
 $$
 列向量正交归一，且 $Av_i=\sqrt{\lambda_i}u_i$，可由此直接回代核验。
+
+::::
 
 **来源**　中文教材 PDF 第 92 页 · 英文教材 PDF 第 148 页 · 英文解答 PDF 第 34 页

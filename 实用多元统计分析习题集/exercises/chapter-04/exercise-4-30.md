@@ -35,6 +35,8 @@ $$
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 ### （a）及（b）逐列的 Box–Cox 变换
 
 对正观测用 $y_\lambda=(x^\lambda-1)/\lambda$，$\lambda=0$ 取 $\log x$。逐列最大化
@@ -49,5 +51,7 @@ $-\tfrac n2\log s_\lambda^2+(\lambda-1)\sum_i\log x_i$，以 $n$ 为方差分母
 ![联合 Box–Cox 似然等高线和变换后的卡方图](../assets/figures/plot-4-30-joint-boxcox.png)
 
 曲线画出相对于最优点的两倍对数似然降幅。样本只有十辆车，幂参数易受个别观测影响；Q–Q 和卡方图用于评价改善程度。
+
+::::
 
 **来源**　中文教材 PDF 第 170 页 · 英文教材 PDF 第 211 页 · 英文解答 PDF 第 65 页

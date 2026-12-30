@@ -21,6 +21,8 @@ $$
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 设 $Z_i=BX_i$。它们是独立同分布的二元正态向量，协方差为 $B\Sigma B^{\mathsf T}$。由 $Z_i-\bar Z=B(X_i-\bar X)$，其散布矩阵为 $B(19S)B^{\mathsf T}$。故两问均有
 $$
 B(19S)B^{\mathsf T}\sim W_2(B\Sigma B^{\mathsf T},19).
@@ -37,5 +39,7 @@ $$
 $$
 
 **（b）** 变换直接选出第 1、3 个分量，尺度矩阵为 $\begin{bmatrix}\sigma_{11}&\sigma_{13}\\\sigma_{13}&\sigma_{33}\end{bmatrix}$，自由度仍为 19。
+
+::::
 
 **来源**　中文教材 PDF 第 169 页 · 英文教材 PDF 第 210 页 · 英文解答 PDF 第 58 页

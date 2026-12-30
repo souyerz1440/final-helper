@@ -29,15 +29,7 @@ $$
 
 ## 答案与解析
 
-### 解题思路
-
-建立 $Y=ZB+E$，含截距时给 Z 加一列 1。最小二乘满足 $Z^{\mathsf T}Z \hat{B}=Z^{\mathsf T}Y$，拟合值为 $Z\hat{B}$，残差为 $Y-Z\hat{B}$。用残差交叉乘积 $\hat{E}^{\mathsf T}\hat{E}$ 和误差自由度评估拟合。
-
-需要比较约简模型时，用两模型的残差平方和或残差平方和矩阵构造 F 或 Wilks 检验。点预测为 $z_{0}^{\mathsf T}\hat{B}$。均值响应的方差乘数为 $z_{0}^{\mathsf T}(Z^{\mathsf T}Z)^{-1}z_{0}$，新观测的预测区间或椭圆要再加 1。
-
-对题目要求的残差分析，查看 Q–Q 图、残差对拟合值图和记录顺序图。用杠杆值辅助寻找对回归面影响较大的观测，再说明保留或剔除对拟合和预测的影响。
-
-### 参考解答
+::::{dropdown} 查看参考答案与解析
 
 **（a）** 直接计算可得
 
@@ -68,5 +60,7 @@ h_{jj} &= \begin{bmatrix} 1 & z_j \end{bmatrix} (\mathbf{Z}'\mathbf{Z})^{-1} \be
 &= \frac{1}{n \sum_{i = 1}^{n} (z_i - \bar{z})^{2}} \left[\sum_{i = 1}^{n} (z_i - \bar{z})^{2} + n(z_j - \bar{z})^{2}\right] = \frac{1}{n} + \frac{(z_j - \bar{z})^{2}}{\sum_{i = 1}^{n} (z_i - \bar{z})^{2}}.
 \end{aligned}
 $$
+
+::::
 
 **来源**　中文教材 PDF 第 339 页 · 英文教材 PDF 第 426 页 · 英文解答 PDF 第 142 页

@@ -20,13 +20,11 @@ $$
 
 ## 答案与解析
 
-### 中文推导
+::::{dropdown} 查看参考答案与解析
 
 记 $\mathbf{W} = \boldsymbol{\Sigma}_{11}^{-1/2}\boldsymbol{\Sigma}_{12}\boldsymbol{\Sigma}_{22}^{-1}\boldsymbol{\Sigma}_{21}\boldsymbol{\Sigma}_{11}^{-1/2}$、$\mathbf{M} = \boldsymbol{\Sigma}_{11}^{-1}\boldsymbol{\Sigma}_{12}\boldsymbol{\Sigma}_{22}^{-1}\boldsymbol{\Sigma}_{21}$。逐项相乘可验证 $\mathbf{M} = \boldsymbol{\Sigma}_{11}^{-1/2}\mathbf{W}\boldsymbol{\Sigma}_{11}^{1/2}$，所以两矩阵相似，有相同特征值。
 
 若 $\mathbf{W}\mathbf{e}_i = \lambda_i \mathbf{e}_i$，则左乘 $\boldsymbol{\Sigma}_{11}^{-1/2}$ 得 $\mathbf{M}(\boldsymbol{\Sigma}_{11}^{-1/2}\mathbf{e}_i) = \lambda_i(\boldsymbol{\Sigma}_{11}^{-1/2}\mathbf{e}_i)$，即题目所要求的特征向量。
-
-### 参考解答
 
 由已知，存在非零向量 $\mathbf{e}_i$ 使得
 
@@ -41,5 +39,7 @@ $$
 $$
 
 因为 $\boldsymbol{\Sigma}_{11}^{-1/2}$ 非奇异且 $\mathbf{e}_i \neq \mathbf{0}$，故 $\boldsymbol{\Sigma}_{11}^{-1/2}\mathbf{e}_i \neq \mathbf{0}$。这直接表明 $\lambda_i$ 是矩阵 $\boldsymbol{\Sigma}_{11}^{-1}\boldsymbol{\Sigma}_{12}\boldsymbol{\Sigma}_{22}^{-1}\boldsymbol{\Sigma}_{21}$ 的特征值，且对应的特征向量为 $\boldsymbol{\Sigma}_{11}^{-1/2}\mathbf{e}_i$（这正是第 $i$ 个典型变量的系数向量 $\mathbf{a}_i$）。证毕。
+
+::::
 
 **来源**　中文教材 PDF 第 453 页 · 英文教材 PDF 第 572 页

@@ -19,6 +19,8 @@ short_title: 4.5 三个例子的条件正态分布
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 对于被预测量 $Y$ 和条件向量 $Z=z$，令 $b=\Sigma_{YZ}\Sigma_{ZZ}^{-1}$。正态条件均值为 $\mu_Y+b(z-\mu_Z)$，条件方差为 $\sigma_Y^2-b\Sigma_{ZY}$。
 
 **（a）** 用 4.2 的 $\sigma_{12}=1/\sqrt2$、$\sigma_{22}=1$，得
@@ -36,5 +38,7 @@ $\Sigma_{ZZ}^{-1}=\frac12\begin{bmatrix}3&-1\\-1&1\end{bmatrix}$，故 $b=(1/2,1
 $$
 X_3\mid X_1=x_1,X_2=x_2\sim N\left((x_1+x_2+3)/2,\ 1/2\right).
 $$
+
+::::
 
 **来源**　中文教材 PDF 第 166 页 · 英文教材 PDF 第 206 页 · 英文解答 PDF 第 56 页

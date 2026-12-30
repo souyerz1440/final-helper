@@ -31,10 +31,12 @@ $$
 
 ## 答案与解析
 
-### 中文推导
+::::{dropdown} 查看参考答案与解析
 
 对分块对角矩阵，Leibniz 展开中非零项只可在各对角块内选置换，所以 $\det\begin{bmatrix}A & 0 \\ 0' & B\end{bmatrix}=\det(A)\det(B)$。
 
 当 $A$ 可逆时，将 $\begin{bmatrix}A & C \\ 0' & B\end{bmatrix}$ 写成 $\begin{bmatrix}A & 0 \\ 0' & B\end{bmatrix}\begin{bmatrix}I & A^{-1}C \\ 0' & I\end{bmatrix}$。右因子是对角为 1 的上三角矩阵，行列式为 1。因此分块上三角矩阵也得到同一乘积。
+
+::::
 
 **来源**　中文教材 PDF 第 167 页 · 英文教材 PDF 第 207 页

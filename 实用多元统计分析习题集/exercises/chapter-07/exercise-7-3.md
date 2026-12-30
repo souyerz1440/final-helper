@@ -25,15 +25,7 @@ $$
 
 ## 答案与解析
 
-### 解题思路
-
-建立 $Y=ZB+E$，含截距时给 Z 加一列 1。最小二乘满足 $Z^{\mathsf T}Z \hat{B}=Z^{\mathsf T}Y$，拟合值为 $Z\hat{B}$，残差为 $Y-Z\hat{B}$。用残差交叉乘积 $\hat{E}^{\mathsf T}\hat{E}$ 和误差自由度评估拟合。
-
-需要比较约简模型时，用两模型的残差平方和或残差平方和矩阵构造 F 或 Wilks 检验。点预测为 $z_{0}^{\mathsf T}\hat{B}$。均值响应的方差乘数为 $z_{0}^{\mathsf T}(Z^{\mathsf T}Z)^{-1}z_{0}$，新观测的预测区间或椭圆要再加 1。
-
-对题目要求的残差分析，查看 Q–Q 图、残差对拟合值图和记录顺序图。用杠杆值辅助寻找对回归面影响较大的观测，再说明保留或剔除对拟合和预测的影响。
-
-### 参考解答
+::::{dropdown} 查看参考答案与解析
 
 按提示，因为 $\mathbf{V}$ 正定，存在对称正定矩阵 $\mathbf{V}^{-1/2}$ 满足 $\mathbf{V}^{-1/2}\mathbf{V}^{-1/2} = \mathbf{V}^{-1}$。在模型两端左乘 $\mathbf{V}^{-1/2}$，令 $\mathbf{Y}^{*} = \mathbf{V}^{-1/2}\mathbf{Y}$，$\mathbf{Z}^{*} = \mathbf{V}^{-1/2}\mathbf{Z}$，$\boldsymbol{\varepsilon}^{*} = \mathbf{V}^{-1/2}\boldsymbol{\varepsilon}$，则变换后的模型 $\mathbf{Y}^{*} = \mathbf{Z}^{*}\boldsymbol{\beta} + \boldsymbol{\varepsilon}^{*}$ 满足经典假设：
 $$
@@ -51,5 +43,7 @@ $$
 s_w^2 = \frac{1}{n - r - 1}\hat{\boldsymbol{\varepsilon}}^{*\prime}\hat{\boldsymbol{\varepsilon}}^{*} = \frac{1}{n - r - 1}(\mathbf{Y} - \mathbf{Z}\hat{\boldsymbol{\beta}}_w)'\mathbf{V}^{-1}(\mathbf{Y} - \mathbf{Z}\hat{\boldsymbol{\beta}}_w)
 $$
 是 $\sigma^2$ 的无偏估计量。
+
+::::
 
 **来源**　中文教材 PDF 第 338 页 · 英文教材 PDF 第 425 页 · 英文解答 PDF 第 140 页

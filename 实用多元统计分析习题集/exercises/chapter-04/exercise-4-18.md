@@ -17,6 +17,8 @@ $$
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 ### 按极大似然估计均值和协方差
 
 对任意给定正定的 $\Sigma$，以 $\bar x$ 居中分解正态对数似然的二次型，和 $\mu$ 有关的部分为 $-n(\bar x-\mu)^{\mathsf T}\Sigma^{-1}(\bar x-\mu)/2$。该项在 $\mu=\bar x$ 处取得最大值。
@@ -34,5 +36,7 @@ $$
 =\frac14\begin{bmatrix}2&1\\1&6\end{bmatrix}
 =\begin{bmatrix}0.5&0.25\\0.25&1.5\end{bmatrix}.
 $$
+
+::::
 
 **来源**　中文教材 PDF 第 169 页 · 英文教材 PDF 第 210 页 · 英文解答 PDF 第 58 页

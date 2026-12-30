@@ -21,6 +21,8 @@ short_title: 2.27 随机向量与线性变换
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 若 $Y=a^{\mathsf T}X$，则 $E(Y)=a^{\mathsf T}\mu$，$\operatorname{Var}(Y)=\sum_i a_i^2\sigma_{ii}+2\sum_{i<j}a_ia_j\sigma_{ij}$。例如（a）的交叉项是 $2(1)(-2)\sigma_{12}$。
 
 | 小问 | 均值 | 方差 |
@@ -32,5 +34,7 @@ short_title: 2.27 随机向量与线性变换
 | （f） | $3\mu_1-4\mu_2$ | $9\sigma_{11}+16\sigma_{22}$ |
 
 （f）中独立性使 $\sigma_{12}=0$。小问编号沿用题面。
+
+::::
 
 **来源**　中文教材 PDF 第 93 页 · 英文教材 PDF 第 149 页 · 英文解答 PDF 第 38 页

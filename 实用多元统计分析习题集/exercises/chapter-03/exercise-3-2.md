@@ -21,6 +21,8 @@ $$
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 ### （a）变量空间与均值
 
 行向量给出散点图中的三个观测。两列分别求均值，得 $\bar x=(4, 1)^{\mathsf T}$，用星号标示。
@@ -33,5 +35,7 @@ $$
 
 $d_1^{\mathsf T}d_1=6$、$d_2^{\mathsf T}d_2=18$，因此两向量长度为 $\sqrt{6}$、$\sqrt{18}$。内积为 -9，故夹角余弦为 -0.8660。若 $D=[d_1,d_2]$，则
 $S_n=D^{\mathsf T}D/3=\tfrac13\begin{bmatrix}6&-9\\-9&18\end{bmatrix}=\begin{bmatrix}2&-3\\-3&6\end{bmatrix}$。$R$ 的非对角元正是上述夹角余弦，即 $R=\begin{bmatrix}1&-0.8660\\-0.8660&1\end{bmatrix}$。
+
+::::
 
 **来源**　中文教材 PDF 第 123 页 · 英文教材 PDF 第 87 页 · 英文解答 PDF 第 45 页

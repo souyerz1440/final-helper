@@ -29,13 +29,11 @@ $$
 
 ## 答案与解析
 
-### 中文推导
+::::{dropdown} 查看参考答案与解析
 
 由 $Z=LF_{1}+\varepsilon $，且因子与特殊误差不相关，得 $\operatorname{Cov}(Z)=L \operatorname{Var}(F_{1})L^{\mathsf T}+\Psi =LL^{\mathsf T}+\Psi $，其中 $L=(0.9,0.7,0.5)^{\mathsf T}$。
 
 三个非对角元为 $0.9\times 0.7=0.63$、$0.9\times 0.5=0.45$、$0.7\times 0.5=0.35$。三个对角元为 $0.81+0.19=1$、$0.49+0.51=1$、$0.25+0.75=1$，恰好重构题给相关矩阵。
-
-### 参考解答
 
 $$
 \boldsymbol{L}' = [0.9,\; 0.7,\; 0.5], \quad \boldsymbol{L}\boldsymbol{L}' = \begin{bmatrix} 0.81 & 0.63 & 0.45 \\ 0.63 & 0.49 & 0.35 \\ 0.45 & 0.35 & 0.25 \end{bmatrix}
@@ -46,5 +44,7 @@ $$
 $$
 \boldsymbol{\rho} = \boldsymbol{L}\boldsymbol{L}' + \boldsymbol{\Psi}
 $$
+
+::::
 
 **来源**　中文教材 PDF 第 423 页 · 英文教材 PDF 第 535 页 · 英文解答 PDF 第 206 页

@@ -23,16 +23,16 @@ $$
 
 ## 答案与解析
 
-### 中文推导
+::::{dropdown} 查看参考答案与解析
 
 两组分别按 $(1,2)$ 与 $(3,4,5)$ 排列。$\Sigma_{11}=\begin{bmatrix}\sigma_{11}&\sigma_{12}\\\sigma_{21}&\sigma_{22}\end{bmatrix}$，$\Sigma_{22}$ 是 $\Sigma$ 的第 3 至 5 行和第 3 至 5 列组成的三阶矩阵。
 
 $\Sigma_{12}=\begin{bmatrix}\sigma_{13}&\sigma_{14}&\sigma_{15}\\\sigma_{23}&\sigma_{24}&\sigma_{25}\end{bmatrix}$，$\Sigma_{21}=\Sigma_{12}^{\mathsf T}$。$\Sigma_{12}$ 的行索引取自第一组、列索引取自第二组。
 
-### 参考解答
-
 $$
 \Sigma = \left[ \begin{array}{c c | c c c} \sigma_{11} & \sigma_{12} & \sigma_{13} & \sigma_{14} & \sigma_{15} \\ \sigma_{21} & \sigma_{22} & \sigma_{23} & \sigma_{24} & \sigma_{25} \\ \hline \sigma_{31} & \sigma_{32} & \sigma_{33} & \sigma_{34} & \sigma_{35} \\ \sigma_{41} & \sigma_{42} & \sigma_{43} & \sigma_{44} & \sigma_{45} \\ \sigma_{51} & \sigma_{52} & \sigma_{53} & \sigma_{54} & \sigma_{55} \end{array} \right] = \left[ \begin{array}{c | c} \Sigma_{11} & \Sigma_{12} \\ \hline \Sigma_{21} & \Sigma_{22} \end{array} \right]
 $$
+
+::::
 
 **来源**　中文教材 PDF 第 94 页 · 英文教材 PDF 第 150 页 · 英文解答 PDF 第 38 页

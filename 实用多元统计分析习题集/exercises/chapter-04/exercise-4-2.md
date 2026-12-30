@@ -17,6 +17,8 @@ short_title: 4.2 二元正态密度的 50% 概率椭圆
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 ### （a）构造二元正态密度
 
 非对角协方差由 $\sigma_{12}=\rho_{12}\sqrt{\sigma_{11}\sigma_{22}}$ 恢复。这里 $\mu=(0, 2)^{\mathsf T}$、$\Sigma=\begin{bmatrix}2&1/\sqrt2\\1/\sqrt2&1\end{bmatrix}$，行列式 $|\Sigma|=3/2$。因此 $f(x)=(2\pi\sqrt{3/2})^{-1}\exp[-Q(x)/2]$。
@@ -28,11 +30,12 @@ $$
 Q(x)=\frac23\left[x_1^2-\sqrt2\,x_1(x_2-2)+2(x_2-2)^2\right].
 $$
 
-
 ### （c）包含一半概率的轮廓
 
 在二元正态模型下，$Q(X)\sim\chi^2_2$。其 50% 分位数为 $2\ln 2\approx1.3863$，故所求轮廓为 $Q(x)=2\ln 2$，内部包含 50% 的概率。中心是 $(0,2)$。协方差矩阵特征值为 $(3\pm\sqrt3)/2$，两个半轴长为 $\sqrt{(2\ln2)\lambda_i}$。
 
 ![二元正态模型的 50% 等密度椭圆与主轴](../assets/figures/plot-4-2-normal-half-ellipse.png)
+
+::::
 
 **来源**　中文教材 PDF 第 165 页 · 英文教材 PDF 第 205 页 · 英文解答 PDF 第 54 页

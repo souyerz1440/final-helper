@@ -21,8 +21,10 @@ $$
 
 ## 答案与解析
 
-### 中文推导
+::::{dropdown} 查看参考答案与解析
 
 用 $S=D^{1/2}RD^{1/2}$，其中 $D=\operatorname{diag}(s_{11},\ldots ,s_{pp})$。取行列式，得到 $\operatorname{det}(S)=\operatorname{det}(D^{1/2})^{2} \operatorname{det}(R)=(\prod _{j}s_{jj}) \operatorname{det}(R)$。此处各变量的样本标准差应为正，以定义 R。
+
+::::
 
 **来源**　中文教材 PDF 第 124 页 · 英文教材 PDF 第 89 页

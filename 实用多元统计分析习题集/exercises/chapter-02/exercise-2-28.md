@@ -51,8 +51,10 @@ $$
 
 ## 答案与解析
 
-### 中文推导
+::::{dropdown} 查看参考答案与解析
 
 写 $Z_{1}=c_{1}^{\mathsf T}X$、$Z_{2}=c_{2}^{\mathsf T}X$。中心化后 $Z_{i}-E(Z_{i})=c_{i}^{\mathsf T}(X-\mu )$。相乘并求期望，常量系数提到期望外，得到 $\operatorname{Cov}(Z_{1},Z_{2})=c_{1}^{\mathsf T} E[(X-\mu )(X-\mu )^{\mathsf T}]c_{2}=c_{1}^{\mathsf T}\Sigma c_{2}$。令 $c_{1}=c_{2}$ 就得到方差。
+
+::::
 
 **来源**　中文教材 PDF 第 93 页 · 英文教材 PDF 第 149 页

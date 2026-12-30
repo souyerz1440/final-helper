@@ -73,10 +73,12 @@ $$
 
 ## 答案与解析
 
-### 中文推导
+::::{dropdown} 查看参考答案与解析
 
 令 $\boldsymbol{w} = \boldsymbol{\Sigma}^{1/2}\boldsymbol{a}$、$\boldsymbol{B} = \boldsymbol{\Sigma}^{-1/2}\boldsymbol{B}_{\mu}\boldsymbol{\Sigma}^{-1/2}$。原目标变为 $\boldsymbol{w}^{\mathsf T}\boldsymbol{B}\boldsymbol{w}/(\boldsymbol{w}^{\mathsf T}\boldsymbol{w})$。设 $\boldsymbol{B}$ 的正交单位特征向量为 $\boldsymbol{q}_j$。展开 $\boldsymbol{w} = \sum_j c_j \boldsymbol{q}_j$，商为 $\sum_j \lambda_j c_j^2 / \sum_j c_j^2$，最大值 $\lambda_1$ 由 $\boldsymbol{w} = \boldsymbol{q}_1$ 取得。
 
 继续求下一方向时，$\operatorname{Cov}(\boldsymbol{a}^{\mathsf T}\boldsymbol{X}, \boldsymbol{a}_j^{\mathsf T}\boldsymbol{X}) = \boldsymbol{w}^{\mathsf T}\boldsymbol{q}_j$。使它为 0 等价于令前面已选方向上的 $c_j$ 消失，剩余最大根为 $\lambda_k$，由 $\boldsymbol{w} = \boldsymbol{q}_k$ 取得。换回 $\boldsymbol{a}_k = \boldsymbol{\Sigma}^{-1/2}\boldsymbol{q}_k$，此向量是 $\boldsymbol{\Sigma}^{-1}\boldsymbol{B}_{\mu}$ 的对应特征向量，且 $\boldsymbol{a}_k^{\mathsf T}\boldsymbol{\Sigma}\boldsymbol{a}_k = 1$。
+
+::::
 
 **来源**　中文教材 PDF 第 520 页 · 英文教材 PDF 第 659 页

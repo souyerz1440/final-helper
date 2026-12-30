@@ -19,7 +19,7 @@ $$
 
 ## 答案与解析
 
-### 中文推导
+::::{dropdown} 查看参考答案与解析
 
 设 $A=P\Lambda P^{\mathsf T}$，其中 $\Lambda$ 的各对角元 $\lambda_{j}>0$，令 $B=A^{1/2}=P\Lambda^{1/2}P^{\mathsf T}$。
 
@@ -27,5 +27,7 @@ $$
 2. **平方还原**：利用 $P^{\mathsf T}P=I$，有 $B^{2}=P\Lambda^{1/2}P^{\mathsf T}P\Lambda^{1/2}P^{\mathsf T}=P\Lambda P^{\mathsf T}=A$，即 $A^{1/2}A^{1/2}=A$。
 3. **逆矩阵**：由于 $\lambda_{j}>0$，$B$ 可逆且 $(A^{1/2})^{-1}=P\Lambda^{-1/2}P^{\mathsf T}=\sum_{i=1}^{m}\lambda_{i}^{-1/2}e_{i}e_{i}^{\mathsf T}=A^{-1/2}$。
 4. **乘积恒等式**：直接相乘得 $A^{1/2}A^{-1/2}=A^{-1/2}A^{1/2}=P\Lambda^{1/2}\Lambda^{-1/2}P^{\mathsf T}=I$，且 $A^{-1/2}A^{-1/2}=P\Lambda^{-1}P^{\mathsf T}=A^{-1}$（同时也有 $A^{-1/2}AA^{-1/2}=I$）。此外 $A^{1/2}$ 的特征值为 $\sqrt{\lambda_j}>0$，故其正定，并与 $A$、$A^{-1/2}$ 共用特征向量。
+
+::::
 
 **来源**　中文教材 PDF 第 92 页 · 英文教材 PDF 第 148 页

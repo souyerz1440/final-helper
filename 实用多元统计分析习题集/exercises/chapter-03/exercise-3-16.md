@@ -15,6 +15,8 @@ $$
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 记 $D=V-\mu_V$，则 $E(D)=0$。展开外积并对每一项取期望：
 $$
 E(VV^{\mathsf T})=E(DD^{\mathsf T})
@@ -22,5 +24,7 @@ E(VV^{\mathsf T})=E(DD^{\mathsf T})
 =\Sigma_V+\mu_V\mu_V^{\mathsf T}.
 $$
 交叉项为零，因为常数向量能移出期望，且 $D$ 已居中。
+
+::::
 
 **来源**　中文教材 PDF 第 125 页 · 英文教材 PDF 第 90 页 · 英文解答 PDF 第 53 页

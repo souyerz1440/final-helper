@@ -21,6 +21,8 @@ short_title: 2.7 正定矩阵和逆矩阵的谱分解
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 **（a）** $\det(A-\lambda I)=(9-\lambda)(6-\lambda)-4=(\lambda-10)(\lambda-5)$。解 $(A-\lambda I)e=0$ 并归一化，得到
 $e_1=(2,-1)^{\mathsf T}/\sqrt5$、$e_2=(1,2)^{\mathsf T}/\sqrt5$。
 
@@ -29,5 +31,7 @@ $e_1=(2,-1)^{\mathsf T}/\sqrt5$、$e_2=(1,2)^{\mathsf T}/\sqrt5$。
 **（c）** $A^{-1}=\frac1{50}\begin{bmatrix}6&2\\2&9\end{bmatrix}$，也可将谱分解中的两个特征值分别取倒数。
 
 **（d）** 由 $Ae_i=\lambda_i e_i$ 左乘 $A^{-1}$，得 $A^{-1}e_i=\lambda_i^{-1}e_i$。因此逆矩阵特征值为 $1/10,1/5$，特征向量仍为 $e_1,e_2$。
+
+::::
 
 **来源**　中文教材 PDF 第 91 页 · 英文教材 PDF 第 147 页 · 英文解答 PDF 第 29 页

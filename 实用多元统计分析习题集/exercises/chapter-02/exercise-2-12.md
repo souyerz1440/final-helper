@@ -33,6 +33,10 @@ $$
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 实对称矩阵可写为 $A=Q\operatorname{diag}(\lambda_1,\ldots,\lambda_p)Q^{\mathsf T}$。$Q^{\mathsf T}Q=I$ 给出 $|Q^{\mathsf T}||Q|=1$。对谱分解取行列式，两个正交因子抵消，剩下对角阵的行列式 $\prod_i\lambda_i$。某个特征值为零时，该结论同样成立。
+
+::::
 
 **来源**　中文教材 PDF 第 91 页 · 英文教材 PDF 第 147 页 · 英文解答 PDF 第 32 页

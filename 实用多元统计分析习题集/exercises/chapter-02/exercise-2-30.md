@@ -49,6 +49,8 @@ $$
 
 ## 答案与解析
 
+::::{dropdown} 查看参考答案与解析
+
 按题面先切分 $\mu$ 与 $\Sigma$。第一块有 2 个变量，第二块有 2 个。均值经左乘变换，组内协方差左右分别乘同一变换与其转置。交叉协方差由
 $$
 \operatorname{Cov}(AX^{(1)},BX^{(2)})
@@ -69,5 +71,7 @@ $$
 | （h） | $B\Sigma_{22}B^{\mathsf T}$ | $\begin{bmatrix}33&36\\36&48\end{bmatrix}$ |
 | （i） | $\Sigma_{12}$ | $\begin{bmatrix}2&2\\1&0\end{bmatrix}$ |
 | （j） | $A\Sigma_{12}B^{\mathsf T}$ | $\begin{bmatrix}0&6\end{bmatrix}$ |
+
+::::
 
 **来源**　中文教材 PDF 第 94 页 · 英文教材 PDF 第 150 页

@@ -13,13 +13,11 @@ short_title: 10.6 典型相关对组内可逆线性变换的不变性
 
 ## 答案与解析
 
-### 中文推导
+::::{dropdown} 查看参考答案与解析
 
 变换后第一组任一线性组合 $\tilde{\mathbf{a}}^{\mathsf T}\mathbf{C}\mathbf{X}^{(1)}$ 等于原变量线性组合 $\mathbf{a}^{\mathsf T}\mathbf{X}^{(1)}$，其中 $\mathbf{a} = \mathbf{C}^{\mathsf T}\tilde{\mathbf{a}}$。第二组同理，$\mathbf{b} = \mathbf{D}^{\mathsf T}\tilde{\mathbf{b}}$。由于 $\mathbf{C}$、$\mathbf{D}$ 可逆，这两组系数对应均为双射。
 
 每对组合实际是同一对随机变量，故最大化目标和单位方差、与先前典型变量不相关等约束都保持。第一根和逐步求得的后续各根均不改变。
-
-### 参考解答
 
 令变换后的随机向量为 $\tilde{\mathbf{X}}^{(1)} = \mathbf{C}\mathbf{X}^{(1)}$ 与 $\tilde{\mathbf{X}}^{(2)} = \mathbf{D}\mathbf{X}^{(2)}$，其中 $\mathbf{C}$ 为 $p \times p$ 非奇异矩阵，$\mathbf{D}$ 为 $q \times q$ 非奇异矩阵。其联合协方差矩阵为
 
@@ -48,5 +46,7 @@ $$
 $$
 
 它们满足单位方差、组内与跨组非配对不相关，并达到与原变量相同的逐阶最大相关系数 $\rho_1^*, \rho_2^*, \dots, \rho_p^*$。因此，典型相关系数在组内非奇异线性变换下保持不变。证毕。
+
+::::
 
 **来源**　中文教材 PDF 第 453 页 · 英文教材 PDF 第 573 页
