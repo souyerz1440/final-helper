@@ -1,6 +1,6 @@
 ---
-title: 习题 2.38　三维 Rayleigh 商的极值
-short_title: 2.38 三维 Rayleigh 商的极值
+title: 习题 2.38　三维对称矩阵 Rayleigh 商的极值
+short_title: 2.38 三维对称矩阵 Rayleigh 商的极值
 ---
 
 [第 2 章题目目录](../chapter-02.md)

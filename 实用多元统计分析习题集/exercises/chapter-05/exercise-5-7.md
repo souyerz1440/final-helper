@@ -1,6 +1,6 @@
 ---
-title: 习题 5.7　汗液数据的两种同时置信区间
-short_title: 5.7 汗液数据的两种同时置信区间
+title: 习题 5.7　女性汗液数据的 T² 与 Bonferroni 同时置信区间
+short_title: 5.7 女性汗液数据的 T² 与 Bonferroni 同时置信区间
 ---
 
 [第 5 章题目目录](../chapter-05.md)

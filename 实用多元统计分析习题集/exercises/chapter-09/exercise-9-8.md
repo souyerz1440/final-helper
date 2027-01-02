@@ -1,6 +1,6 @@
 ---
-title: 习题 9.8　因子载荷、共同度与因子得分
-short_title: 9.8 因子载荷、共同度与因子得分
+title: 习题 9.8　因子分析中的唯一非合理解与 Heywood 现象
+short_title: 9.8 因子分析中的唯一非合理解与 Heywood 现象
 ---
 
 [第 9 章题目目录](../chapter-09.md)

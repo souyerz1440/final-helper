@@ -1,6 +1,6 @@
 ---
-title: 习题 6.8　三个处理的单因素 MANOVA
-short_title: 6.8 三个处理的单因素 MANOVA
+title: 习题 6.8　三处理组二元响应的单因素 MANOVA 计算
+short_title: 6.8 三处理组二元响应的单因素 MANOVA 计算
 ---
 
 [第 6 章题目目录](../chapter-06.md)

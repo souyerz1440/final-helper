@@ -1,6 +1,6 @@
 ---
-title: 习题 6.37　彩龟协方差的 Box M 检验
-short_title: 6.37 彩龟协方差的 Box M 检验
+title: 习题 6.37　雌雄彩龟协方差齐性的 Box M 检验
+short_title: 6.37 雌雄彩龟协方差齐性的 Box M 检验
 ---
 
 [第 6 章题目目录](../chapter-06.md)

@@ -1,6 +1,6 @@
 ---
-title: 习题 4.19　正态样本的标准化与散布矩阵
-short_title: 4.19 正态样本的标准化与散布矩阵
+title: 习题 4.19　正态样本马氏距离与 Wishart 抽样分布
+short_title: 4.19 正态样本马氏距离与 Wishart 抽样分布
 ---
 
 [第 4 章题目目录](../chapter-04.md)

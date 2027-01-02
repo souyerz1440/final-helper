@@ -1,6 +1,6 @@
 ---
-title: 习题 2.12　对称矩阵行列式与特征值
-short_title: 2.12 对称矩阵行列式与特征值
+title: 习题 2.12　对称矩阵行列式等于特征值之积
+short_title: 2.12 对称矩阵行列式等于特征值之积
 ---
 
 [第 2 章题目目录](../chapter-02.md)
@@ -14,8 +14,6 @@ short_title: 2.12 对称矩阵行列式与特征值
 $$
 | P | | \Lambda P ^ {\prime} | = | P | | \Lambda | | P ^ {\prime} | = | \Lambda | | I |, \text {因为} | I | = | P ^ {\prime} P | = | P ^ {\prime} | | P |. \text {运用练习2.11的结论.}
 $$
-
-关联题与数据　[习题 2.11](../chapter-02/exercise-2-11.md)
 
 ### 本题所用公式
 

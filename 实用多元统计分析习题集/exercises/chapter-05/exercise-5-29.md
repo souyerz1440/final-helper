@@ -1,6 +1,6 @@
 ---
-title: 习题 5.29　车身厚度的均值目标检验
-short_title: 5.29 车身厚度的均值目标检验
+title: 习题 5.29　汽车车身装配偏离为零的 Hotelling T² 检验
+short_title: 5.29 汽车车身装配偏离为零的 Hotelling T² 检验
 ---
 
 [第 5 章题目目录](../chapter-05.md)

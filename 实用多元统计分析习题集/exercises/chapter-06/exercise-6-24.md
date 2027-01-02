@@ -1,6 +1,6 @@
 ---
-title: 习题 6.24　三个时期头骨尺寸的单因素 MANOVA
-short_title: 6.24 三个时期头骨尺寸的单因素 MANOVA
+title: 习题 6.24　古埃及三个时期头骨尺寸的单因素 MANOVA
+short_title: 6.24 古埃及三个时期头骨尺寸的单因素 MANOVA
 ---
 
 [第 6 章题目目录](../chapter-06.md)

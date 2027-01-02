@@ -1,6 +1,6 @@
 ---
-title: 习题 6.31　花生地块与品种的双因素 MANOVA
-short_title: 6.31 花生地块与品种的双因素 MANOVA
+title: 习题 6.31　花生不同地块与品种的双因素 MANOVA
+short_title: 6.31 花生不同地块与品种的双因素 MANOVA
 ---
 
 [第 6 章题目目录](../chapter-06.md)

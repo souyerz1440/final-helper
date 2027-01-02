@@ -1,6 +1,6 @@
 ---
-title: 习题 6.21　Aa 与 Baa 债券财务比率比较
-short_title: 6.21 Aa 与 Baa 债券财务比率比较
+title: 习题 6.21　Aa 与 Baa 级公司债券财务比率的双样本比较
+short_title: 6.21 Aa 与 Baa 级公司债券财务比率的双样本比较
 ---
 
 [第 6 章题目目录](../chapter-06.md)

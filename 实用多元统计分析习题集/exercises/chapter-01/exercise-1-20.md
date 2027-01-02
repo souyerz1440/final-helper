@@ -1,6 +1,6 @@
 ---
-title: 习题 1.20　企业破产点云与 Fisher 方向
-short_title: 1.20 企业破产点云与 Fisher 方向
+title: 习题 1.20　企业破产财务指标的点云与判别方向
+short_title: 1.20 企业破产财务指标的点云与判别方向
 ---
 
 [第 1 章题目目录](../chapter-01.md)

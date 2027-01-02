@@ -1,6 +1,6 @@
 ---
-title: 习题 11.26　Logistic 回归分类与诊断
-short_title: 11.26 Logistic 回归分类与诊断
+title: 习题 11.26　基于流动性指标的企业破产 Logistic 回归分类
+short_title: 11.26 基于流动性指标的企业破产 Logistic 回归分类
 ---
 
 [第 11 章题目目录](../chapter-11.md)

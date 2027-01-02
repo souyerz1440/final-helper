@@ -1,6 +1,6 @@
 ---
-title: 习题 11.36　Logistic 回归分类与诊断
-short_title: 11.36 Logistic 回归分类与诊断
+title: 习题 11.36　鲑鱼生长环数据的 Logistic 回归分类与 APER 比较
+short_title: 11.36 鲑鱼生长环数据的 Logistic 回归分类与 APER 比较
 ---
 
 [第 11 章题目目录](../chapter-11.md)

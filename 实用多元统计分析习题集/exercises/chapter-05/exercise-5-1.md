@@ -1,6 +1,6 @@
 ---
-title: 习题 5.1　小样本均值向量检验
-short_title: 5.1 小样本均值向量检验
+title: 习题 5.1　小样本二元均值向量的 Hotelling T² 检验
+short_title: 5.1 小样本二元均值向量的 Hotelling T² 检验
 ---
 
 [第 5 章题目目录](../chapter-05.md)

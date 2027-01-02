@@ -1,6 +1,6 @@
 ---
-title: 习题 6.15　塑料薄膜主效应的 Wilks 检验与区间
-short_title: 6.15 塑料薄膜主效应的 Wilks 检验与区间
+title: 习题 6.15　塑料薄膜双因素 MANOVA 主效应检验与区间
+short_title: 6.15 塑料薄膜双因素 MANOVA 主效应检验与区间
 ---
 
 [第 6 章题目目录](../chapter-06.md)

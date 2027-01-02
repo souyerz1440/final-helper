@@ -1,6 +1,6 @@
 ---
-title: 习题 6.2　污水配对均值差的两类同时区间
-short_title: 6.2 污水配对均值差的两类同时区间
+title: 习题 6.2　污水配对均值差的 T² 与 Bonferroni 区间比较
+short_title: 6.2 污水配对均值差的 T² 与 Bonferroni 区间比较
 ---
 
 [第 6 章题目目录](../chapter-06.md)

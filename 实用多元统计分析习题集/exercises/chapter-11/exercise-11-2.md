@@ -1,6 +1,6 @@
 ---
-title: 习题 11.2　判别规则、先验代价与误判率
-short_title: 11.2 判别规则、先验代价与误判率
+title: 习题 11.2　割草机购买数据的 Fisher 判别、混淆矩阵与 APER
+short_title: 11.2 割草机购买数据的 Fisher 判别、混淆矩阵与 APER
 ---
 
 [第 11 章题目目录](../chapter-11.md)

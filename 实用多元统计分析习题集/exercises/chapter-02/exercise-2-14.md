@@ -1,6 +1,6 @@
 ---
-title: 习题 2.14　正交相似变换保持特征值
-short_title: 2.14 正交相似变换保持特征值
+title: 习题 2.14　正交相似变换保持特征值不变
+short_title: 2.14 正交相似变换保持特征值不变
 ---
 
 [第 2 章题目目录](../chapter-02.md)
@@ -10,8 +10,6 @@ short_title: 2.14 正交相似变换保持特征值
 如果 $Q$ 是正交阵，证明 $\underset{(p\times p)}{Q'} A \underset{(p\times p)}{Q}$ 和 $\underset{(p\times p)}{A}$ 有相同的特征值.
 
 提示：设 $\lambda$ 是 $A$ 的一个特征值，则 $0 = |A - \lambda I|$ 。由练习2.13和结论2A.11(e)，因为 $Q'Q = I$ ，可有 $0 = |Q'| |A - \lambda I|| Q| = |Q'AQ - \lambda I|$ 。
-
-关联题与数据　[习题 2.13](../chapter-02/exercise-2-13.md)
 
 ## 答案与解析
 

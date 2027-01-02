@@ -1,6 +1,6 @@
 ---
-title: 习题 4.30　二手车数据的边际与联合 Box–Cox 变换
-short_title: 4.30 二手车数据的边际与联合 Box–Cox 变换
+title: 习题 4.30　二手车数据的边际与联合 Box–Cox 幂变换
+short_title: 4.30 二手车数据的边际与联合 Box–Cox 幂变换
 ---
 
 [第 4 章题目目录](../chapter-04.md)

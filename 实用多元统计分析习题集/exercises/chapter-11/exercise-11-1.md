@@ -1,6 +1,6 @@
 ---
-title: 习题 11.1　等先验等代价的线性判别
-short_title: 11.1 等先验等代价的线性判别
+title: 习题 11.1　小样本两总体的等先验 Fisher 线性判别
+short_title: 11.1 小样本两总体的等先验 Fisher 线性判别
 ---
 
 [第 11 章题目目录](../chapter-11.md)
