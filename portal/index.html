@@ -28,6 +28,8 @@
       --pill-text: #334155;
       --accent-msa: #4f46e5;
       --accent-msa-soft: rgba(79, 70, 229, 0.10);
+      --accent-lm: #7c3aed;
+      --accent-lm-soft: rgba(124, 58, 237, 0.10);
       --accent-db: #059669;
       --accent-db-soft: rgba(5, 150, 105, 0.10);
       --accent-net: #0284c7;
@@ -56,6 +58,8 @@
       --pill-text: #cbd5e1;
       --accent-msa: #818cf8;
       --accent-msa-soft: rgba(129, 140, 248, 0.16);
+      --accent-lm: #a78bfa;
+      --accent-lm-soft: rgba(167, 139, 250, 0.16);
       --accent-db: #34d399;
       --accent-db-soft: rgba(52, 211, 153, 0.16);
       --accent-net: #38bdf8;
@@ -281,6 +285,7 @@
     }
 
     .card-msa { --card-accent: var(--accent-msa); --card-soft: var(--accent-msa-soft); }
+    .card-lm  { --card-accent: var(--accent-lm);  --card-soft: var(--accent-lm-soft); }
     .card-db  { --card-accent: var(--accent-db);  --card-soft: var(--accent-db-soft); }
     .card-net { --card-accent: var(--accent-net); --card-soft: var(--accent-net-soft); }
     .card-fin { --card-accent: var(--accent-fin); --card-soft: var(--accent-fin-soft); }
@@ -446,6 +451,7 @@
       </a>
       <nav class="topbar-nav" aria-label="课程快捷导航">
         <a class="topbar-link" href="./multivariate/">多元统计分析</a>
+        <a class="topbar-link" href="./linear-models/">线性模型</a>
         <a class="topbar-link" href="./db/">数据库系统概念</a>
         <a class="topbar-link" href="./network/">计算机网络</a>
         <a class="topbar-link" href="./fineng/">金工练习室</a>
@@ -467,12 +473,12 @@
       <div class="eyebrow">MyST Book · 期末复习整合站点</div>
       <h1>期末复习习题与解析导航</h1>
       <p>
-        一站式整合四门核心课程的中文习题集、解析与交互式练习室。点击下方任意模块即可进入学习。
+        一站式整合五门核心课程的中文习题集、解析与交互式练习室。点击下方任意模块即可进入学习。
       </p>
       <div class="stats-bar">
-        <span class="stat-chip"><strong>4</strong> 门核心课程</span>
-        <span class="stat-chip"><strong>38</strong> 个完整章节</span>
-        <span class="stat-chip"><strong>1,200+</strong> 道习题与自测</span>
+        <span class="stat-chip"><strong>5</strong> 门核心课程</span>
+        <span class="stat-chip"><strong>44</strong> 个完整章节</span>
+        <span class="stat-chip"><strong>1,300+</strong> 道习题与自测</span>
       </div>
     </section>
 
@@ -502,6 +508,40 @@
         </div>
         <div class="card-footer">
           <span>进入多元统计分析 Book</span>
+          <span class="card-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </span>
+        </div>
+      </a>
+
+      <a class="module-card card-lm" href="./linear-models/">
+        <div class="card-header">
+          <div class="card-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 3v18h18"></path>
+              <path d="M6 16 19 6"></path>
+              <circle cx="8" cy="13" r="1.2"></circle>
+              <circle cx="12" cy="12" r="1.2"></circle>
+              <circle cx="16" cy="8" r="1.2"></circle>
+            </svg>
+          </div>
+          <span class="card-badge">6 专题 · 104 题</span>
+        </div>
+        <h2 class="card-title">线性模型习题集</h2>
+        <p class="card-subtitle">Wu &amp; Wu 第 4–5 章 + Montgomery 第 6 版精选</p>
+        <p class="card-desc">
+          覆盖最小二乘估计、Gauss-Markov 定理、线性约束与分块回归、广义/加权最小二乘、一般线性假设 F 检验、复相关系数、失拟检验、置信椭球与多重比较，并补全全部正文引用公式与定理。
+        </p>
+        <div class="card-tags">
+          <span class="tag">正文引用补全</span>
+          <span class="tag">答案默认折叠</span>
+          <span class="tag">考纲精准对齐</span>
+        </div>
+        <div class="card-footer">
+          <span>进入线性模型 Book</span>
           <span class="card-arrow" aria-hidden="true">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M5 12h14"></path>

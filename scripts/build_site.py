@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 MODULES = [
     {"slug": "multivariate", "dir": "实用多元统计分析习题集"},
+    {"slug": "linear-models", "dir": "线性模型习题集"},
     {"slug": "db", "dir": "db-answer"},
     {"slug": "network", "dir": "计算机网络习题集"},
 ]

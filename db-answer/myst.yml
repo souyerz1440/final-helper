@@ -24,6 +24,8 @@ site:
       url: https://souyerz1440.github.io/final-helper/
     - title: 多元统计分析
       url: https://souyerz1440.github.io/final-helper/multivariate/
+    - title: 线性模型
+      url: https://souyerz1440.github.io/final-helper/linear-models/
     - title: 数据库系统概念
       url: /
     - title: 计算机网络

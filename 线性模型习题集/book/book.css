@@ -1,0 +1,44 @@
+@import url("./katex/katex.min.css");
+
+@font-face {
+  font-family: "LXGW WenKai";
+  src: url("./LXGWWenKai-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --exercise-font: "LXGW WenKai", "Microsoft YaHei", "PingFang SC", serif;
+}
+
+html, body, article, article p, article li, article table, article figcaption {
+  font-family: var(--exercise-font);
+}
+
+article {
+  line-height: 1.85;
+}
+
+article img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin-inline: auto;
+}
+
+article .katex-display, article table {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+article details {
+  margin-top: 1.25rem;
+  border-radius: 0.5rem;
+}
+
+article details > summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+

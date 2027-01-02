@@ -1,0 +1,38 @@
+version: 1
+
+extends:
+  - toc.yml
+
+project:
+  title: 线性模型习题与解析
+  description: Wu & Wu《An Introduction to Regression Analysis》第 4–5 章与 Montgomery《Introduction to Linear Regression Analysis》第 6 版精选习题与解析
+  numbering:
+    equations: false
+  static_files:
+    - LXGWWenKai-Regular.ttf
+    - book/katex
+  exclude:
+    - "_build/**"
+    - ".venv-book/**"
+    - "*.pdf"
+
+site:
+  template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
+  title: 线性模型习题与解析
+  nav:
+    - title: 导航首页
+      url: https://souyerz1440.github.io/final-helper/
+    - title: 多元统计分析
+      url: https://souyerz1440.github.io/final-helper/multivariate/
+    - title: 线性模型
+      url: /
+    - title: 数据库系统概念
+      url: https://souyerz1440.github.io/final-helper/db/
+    - title: 计算机网络
+      url: https://souyerz1440.github.io/final-helper/network/
+  options:
+    folders: true
+    favicon: book/favicon.ico
+    style: book/book.css
+    logo_text: 线性模型习题集
+    outline_maxdepth: 3

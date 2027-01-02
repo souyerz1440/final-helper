@@ -4,6 +4,7 @@
 
 - **导航首页**：`https://souyerz1440.github.io/final-helper/`
 - **实用多元统计分析**（12 章 · 173 题精选）：`https://souyerz1440.github.io/final-helper/multivariate/`
+- **线性模型习题集**（Wu & Wu 第 4–5 章 + Montgomery 第 6 版 · 104 题）：`https://souyerz1440.github.io/final-helper/linear-models/`
 - **数据库系统概念**（12 章 · 245 题）：`https://souyerz1440.github.io/final-helper/db/`
 - **计算机网络：自顶向下方法**（6 章 · 601 题，含 41 道交互题与 208 道自测题）：`https://souyerz1440.github.io/final-helper/network/`
 - **金工练习室**（金融工程第 1–8 章 · 81 类参数化计算题 + 26 组概念辨析 + 89 道自测题）：`https://souyerz1440.github.io/final-helper/fineng/`
@@ -19,6 +20,7 @@ final-helper/
 ├── scripts/build_site.py          # 统一构建脚本（设置 BASE_URL 并修正交互题路径）
 ├── start_site.py                  # 本地预览服务器
 ├── 实用多元统计分析习题集/          # MyST Book 模块 -> /multivariate/
+├── 线性模型习题集/                  # MyST Book 模块 -> /linear-models/
 ├── db-answer/                     # MyST Book 模块 -> /db/
 └── 计算机网络习题集/                # MyST Book 模块 -> /network/
 ```
