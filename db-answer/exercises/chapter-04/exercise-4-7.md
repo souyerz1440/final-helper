@@ -16,6 +16,8 @@ short_title: 4.7 雇员数据库的 SQL DDL 与参照完整性定义
 
 给出该数据库的 SQL DDL 定义。识别应当成立的参照完整性约束（referential-integrity constraints），并将其包含在 DDL 定义中。
 
+![图 4.12 雇员数据库](../assets/ch04/Figure_4.12.png)
+
 ::::{dropdown} 查看参考答案与解析
 
 ### 参照完整性约束分析

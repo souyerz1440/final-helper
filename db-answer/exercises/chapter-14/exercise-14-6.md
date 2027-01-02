@@ -9,6 +9,8 @@ short_title: 14.6 B+ 树范围查询迭代器 findRangeIterator() 伪代码
 
 为 $\text{B}^+$ 树编写函数 `findRangeIterator()` 的伪代码。该函数与教材图 14.12 中的 `findRange()` 类似，区别在于它返回一个迭代器对象（iterator object），如第 14.3.2 节所述。同时给出该迭代器类的伪代码，包括迭代器对象中的成员变量以及 `next()` 方法。
 
+![图 14.12 B+ 树范围查询算法 findRange()](../assets/ch14/Figure_14.12.png)
+
 ::::{dropdown} 查看参考答案与解析
 
 ### 1. `findRangeIterator(lb, ub)` 伪代码

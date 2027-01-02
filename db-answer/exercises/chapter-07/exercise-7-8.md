@@ -11,6 +11,8 @@ short_title: 7.8 线性时间属性集闭包算法的正确性与效率
 
 ![](../assets/ch07/Figure7.18.png)
 
+![图 7.8 计算属性集闭包的算法](../assets/ch07/Figure_7.8.png)
+
 ::::{dropdown} 查看参考答案与解析
 
 ### 一、正确性证明

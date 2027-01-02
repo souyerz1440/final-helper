@@ -23,7 +23,10 @@ increment(X) by C
 | **X** | false | false | false |
 | **I** | false | false | true |
 
+![图 18.25 包含增量锁模式的锁相容性矩阵](../assets/ch18/Figure_18.25.png)
+
 a. 证明：如果所有事务都按相应模式对所访问的数据加锁，则两阶段封锁协议（2PL）保证可串行化。
+
 b. 说明引入增量模式锁（I 锁）为什么能够提高并发度。
 
 ::::{dropdown} 查看参考答案与解析

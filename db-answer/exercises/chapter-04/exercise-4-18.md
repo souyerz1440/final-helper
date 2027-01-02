@@ -9,6 +9,8 @@ short_title: 4.18 查找没有经理的雇员（外连接与非外连接）
 
 针对图 4.12 所示的雇员数据库（`employee(ID, person_name, street, city)`、`manages(ID, manager_id)`，主码均为 `ID`），编写一条查询，找出所有**没有经理**的雇员的 `ID`。注意：雇员可能根本没有出现在 `manages` 关系中，或者其 `manager_id` 为 `NULL`。请先使用**外连接**编写该查询，然后再**完全不使用外连接**重写该查询。
 
+![图 4.12 雇员数据库](../assets/ch04/Figure_4.12.png)
+
 ::::{dropdown} 查看参考答案与解析
 
 由于 `manages` 的主码是 `ID`，每位雇员在 `manages` 中至多有一条记录。

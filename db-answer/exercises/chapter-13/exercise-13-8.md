@@ -10,6 +10,7 @@ short_title: 13.8 PostgreSQL 小缓冲区与操作系统文件缓存协同
 PostgreSQL 通常使用较小的数据库共享缓冲区（shared buffer），而将剩余的可用主存留给操作系统的缓冲区管理器用于文件系统缓存（page cache / file system buffering）。请解释：
 
 a. 这种做法有什么好处？
+
 b. 这种做法的一个主要局限性是什么？
 
 ::::{dropdown} 查看参考答案与解析

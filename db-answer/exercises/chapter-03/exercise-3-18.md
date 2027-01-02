@@ -16,6 +16,8 @@ short_title: 3.18 雇员数据库 SQL DDL 定义
 - `company` ($\underline{\text{company\_name}}$, `city`)
 - `manages` ($\underline{\text{ID}}$, `manager_id`)
 
+![图 3.19 雇员数据库](../assets/ch03/Figure_3.19.png)
+
 ::::{dropdown} 查看参考答案与解析
 
 ```sql

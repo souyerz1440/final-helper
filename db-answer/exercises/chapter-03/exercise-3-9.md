@@ -16,12 +16,20 @@ short_title: 3.9 雇员数据库复杂查询
 
 请用 SQL 写出以下各查询的表达式：
 
+![图 3.19 雇员数据库](../assets/ch03/Figure_3.19.png)
+
 a. 找出所有为 `"First Bank Corporation"` 工作的雇员的 `ID`、姓名和居住城市。
+
 b. 找出所有为 `"First Bank Corporation"` 工作且工资超过 \$10,000 的雇员的 `ID`、姓名和居住城市。
+
 c. 找出所有不为 `"First Bank Corporation"` 工作的雇员的 `ID`。
+
 d. 找出所有工资高于 `"Small Bank Corporation"` 中**每一位**雇员工资的雇员 `ID`。
+
 e. 假设一家公司可以位于多个城市。找出位于 `"Small Bank Corporation"` 所在**每一个**城市的所有公司名称。
+
 f. 找出雇员人数最多的公司名称（若存在并列最多的公司，全部列出）。
+
 g. 找出雇员平均工资高于 `"First Bank Corporation"` 雇员平均工资的所有公司名称。
 
 ::::{dropdown} 查看参考答案与解析

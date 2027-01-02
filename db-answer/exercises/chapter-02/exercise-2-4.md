@@ -9,6 +9,8 @@ short_title: 2.4 由单个关系实例判断超码与主码
 
 在图 2.1 所示的 `instructor` 关系实例中，没有两位教师具有相同的 `name`。由此，我们能否得出结论：`name` 可以用作 `instructor` 的超码（superkey）或主码（primary key）？
 
+![图 2.1 instructor 关系实例](../assets/ch02/Figure_2.1.png)
+
 ::::{dropdown} 查看参考答案与解析
 
 **不能。**

@@ -10,7 +10,9 @@ short_title: 17.20 各隔离级别下的不可串行化调度示例
 对于以下每种隔离性级别，请给出一个满足指定的隔离性级别、但**不是可串行化调度**的示例：
 
 a. 未提交读（`read uncommitted`）
+
 b. 已提交读（`read committed`）
+
 c. 可重复读（`repeatable read`）
 
 ::::{dropdown} 查看参考答案与解析

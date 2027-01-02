@@ -10,6 +10,7 @@ short_title: 3.5 使用 CASE 表达式划分成绩等级
 假设有一个关系 `marks(ID, score)`，我们希望根据分数为学生评定等级：若 $\text{score} < 40$，等级为 `F`；若 $40 \le \text{score} < 60$，等级为 `C`；若 $60 \le \text{score} < 80$，等级为 `B`；若 $80 \le \text{score}$，等级为 `A`。请编写 SQL 查询完成以下任务：
 
 a. 根据 `marks` 关系，显示每位学生的等级。
+
 b. 找出获得各个等级的学生人数。
 
 ::::{dropdown} 查看参考答案与解析

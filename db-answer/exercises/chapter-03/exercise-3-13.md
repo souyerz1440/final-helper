@@ -17,6 +17,8 @@ short_title: 3.13 保险数据库 SQL DDL 定义
 - `owns` ($\underline{\text{driver\_id}}$, $\underline{\text{license\_plate}}$)
 - `participated` ($\underline{\text{report\_number}}$, $\underline{\text{license\_plate}}$, `driver_id`, `damage_amount`)
 
+![图 3.17 保险数据库](../assets/ch03/Figure_3.17.png)
+
 ::::{dropdown} 查看参考答案与解析
 
 ```sql

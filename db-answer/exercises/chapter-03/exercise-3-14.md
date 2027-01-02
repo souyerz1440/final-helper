@@ -9,7 +9,10 @@ short_title: 3.14 保险数据库事故统计与赔偿更新
 
 考虑图 3.17 的保险数据库（下划线标示主码），为该关系数据库构造以下 SQL 语句：
 
+![图 3.17 保险数据库](../assets/ch03/Figure_3.17.png)
+
 a. 找出涉及属于名为 `"John Smith"` 的人的汽车的事故总数。
+
 b. 将车牌号（`license_plate`）为 `"AABB2000"` 的汽车在报告编号（`report_number`）为 `"AR2197"` 的事故中的赔偿金额（`damage_amount`）更新为 \$3,000。
 
 ::::{dropdown} 查看参考答案与解析

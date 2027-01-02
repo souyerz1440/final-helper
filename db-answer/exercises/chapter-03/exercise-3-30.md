@@ -16,6 +16,8 @@ FROM instructor;
 
 由于一组数的平均值定义为所有数之和除以数的个数，我们可能会预期该查询的结果为 0。对于图 2.1 中的示例 `instructor` 关系，结果确实为 0。但存在其他可能的 `instructor` 关系实例，使得该查询的结果**不为 0**。请给出这样一个实例，并解释为什么结果不为 0。
 
+![图 2.1 instructor 关系实例](../assets/ch02/Figure_2.1.png)
+
 ::::{dropdown} 查看参考答案与解析
 
 考虑如下包含空值（`NULL`）的 `instructor` 关系实例：

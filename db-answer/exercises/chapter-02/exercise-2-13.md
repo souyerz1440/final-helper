@@ -16,6 +16,8 @@ short_title: 2.13 银行数据库的模式图
 - `account(account_number, branch_name, balance)`
 - `depositor(ID, account_number)`
 
+![图 2.18 银行数据库](../assets/ch02/Figure_2.18.png)
+
 ::::{dropdown} 查看参考答案与解析
 
 图 2.18 银行数据库的模式图如下所示（带下划线的属性为主码，有向箭头从外码属性指向被参照关系的主码属性）：
